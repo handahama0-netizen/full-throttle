@@ -1,201 +1,199 @@
 {
- "date": "2026-12-02",
- "time": "08:35",
- "market": "S&P 500 steg 0,83 % till 7 405 och Nasdaq 1,31 % i tisdags när AI- och chipaktierna fortsatte studsa, medan MongoDB, Okta och Marvell föll efter stängning på sina rapporter. Brent steg över 95 dollar efter attacker mot sjöfarten i Hormuzsundet och 10-årsräntan rörde sig mellan 4,93 och 4,98 %, med en Fed-höjning den 9 december prisad till cirka 96 %. OMXS30 steg 0,32 % till 3 308 och VIX har sjunkit till 19,3.",
+ "date": "2026-12-03",
+ "time": "08:29",
+ "market": "Dow steg 0,63 % till 51 257 i onsdags medan S&P 500 slutade nästan oförändrat (−0,04 %, 7 401) och Nasdaq föll 0,45 % när chipaktierna backade (SMH −2,5 %, Nvidia −3,2 %) och hälsovård ledde (XLV +1,7 %). Salesforce föll cirka 10 % efter stängning på en svagare prognos, Brent steg mot 96 dollar efter minor mot tankfartyg vid Hormuz och 10-årsräntan ligger nära 5 % med en Fed-höjning den 9 december prisad till cirka 90 %. OMXS30 steg 0,88 % till 3 337 och VIX föll till 18,4.",
  "picks": [
   {
-   "ticker": "CI",
+   "ticker": "INTU",
    "label": "Köpläge",
-   "title": "⚡ Smart: Cigna i Fire Sale efter ett bolagsspecifikt fall",
-   "why": "Cigna ligger 7,4 % under 200-veckorssnittet (Fire Sale) och har Smart-signal. Aktien föll 9,1 % senaste månaden, varav 12,9 procentenheter bolagsspecifikt (z −1,66), medan vinstprognosen för nästa år bara ändrats från 33,49 till 33,28 dollar, vilket ser ut som en överreaktion. ROE 15,7 %, PEG 0,69 och framåtblickande P/E 8,2.",
-   "levels": "Very Cheap under 317,7 USD · Cheap under 346,5 USD · 200W 288,8 USD",
-   "risk": "Sjukförsäkringsbolagen är politiskt utsatta och temat har fallit brett, så fallet kan fortsätta trots stabila prognoser.",
+   "title": "⚡ Smart Intuit i Fire Sale, 48 % under 200W",
+   "why": "Intuit ligger 48,4 % under 200-veckorssnittet (531,8 dollar) och klarar alla Lower Risk-krav med ROE 25,6 % och PEG 0,84 till framåt-P/E 10,6. Fallet senaste månaden (−22,1 %) är till största delen bolagsspecifikt (−17,5 %, z −1,15) medan vinstprognosen för nästa år bara sänkts 0,7 %, och Trefis noterar ett fritt kassaflöde kring 12 % av börsvärdet.",
+   "levels": "Fire Sale under 532 dollar (200W) · Very Cheap under 585 · Cheap under 638",
+   "risk": "Mjukvarusektorn pressas av AI-oron och Salesforce svaga prognos kan dra ned hela gruppen.",
    "sources": [
     {
-     "t": "Sidans data (universe.json, macro.json)",
+     "t": "Sidans data (universe.json)",
      "u": "https://handahama0-netizen.github.io/full-throttle/"
     },
     {
-     "t": "Yahoo Finance: Cigna Stock Trades at a Discount",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/cigna-stock-trades-discount-investors-122200951.html"
+     "t": "Trefis: Can Intuit's 12% cash yield lift it to $410?",
+     "u": "https://www.trefis.com/stock/intu/articles/630491/can-intuit-s-12-cash-yield-lift-it-to-410/2026-12-02"
     }
    ]
   },
   {
-   "ticker": "CRM",
-   "label": "Bevaka",
-   "title": "⚡ Smart: Salesforce rapporterar i kväll mitt i AI-oron",
-   "why": "Salesforce ligger 18,8 % under 200W (Fire Sale) med ROE 19,4 %, PEG 0,64 och framåtblickande P/E 12,1, och vinstprognosen har höjts 0,1 % senaste månaden. Aktien föll 16,2 % på en månad, mest sektordrivet efter att Anthropics essä om att ersätta extern mjukvara fick sex mjukvaruaktier att tappa nära 12 miljarder dollar i börsvärde i måndags. Rapporten efter stängning i kväll avgör om fallet är en överreaktion.",
-   "levels": "Very Cheap under 263,3 USD · Cheap under 287,3 USD · 200W 239,4 USD",
-   "risk": "En svag prognos i kväll kan bekräfta att AI pressar mjukvarubolagens tillväxt.",
+   "ticker": "NFLX",
+   "label": "Köpläge",
+   "title": "⚡ Smart Netflix: bolagsspecifikt fall utan prognossänkning",
+   "why": "Netflix är i Fire Sale 19,7 % under 200W (74,8 dollar) med ROE 53,5 % och PEG 0,70. Senaste månaden föll aktien 3,6 % men bolagsspecifikt 14,9 % (z −1,44) och på tre månader 28 % (z −1,56), samtidigt som vinstprognosen bara rört sig −0,06 %, vilket ser mer ut som överreaktion än försämrad fundamenta.",
+   "levels": "Fire Sale under 74,8 dollar (200W) · Very Cheap under 82,3 · Cheap under 89,7",
+   "risk": "Fler analytiker har sänkt än höjt senaste månaden (25 mot 11) och tillväxten väntas avta.",
    "sources": [
     {
-     "t": "Sidans data (universe.json, macro.json)",
+     "t": "Sidans data (universe.json)",
      "u": "https://handahama0-netizen.github.io/full-throttle/"
     },
     {
-     "t": "Wisevoter: Software Stocks Slide on Anthropic Essay",
-     "u": "https://wisevoter.com/world/us/2026/11/30/software-stocks-fall-anthropic-in-house-software"
-    },
-    {
-     "t": "Barron's: How a Single Line in an Anthropic Blog Post Sparked a Software Downturn",
-     "u": "https://www.barrons.com/articles/anthropic-claude-in-house-software-stocks-c41a215a?siteid=yhoof2&yptr=yahoo"
+     "t": "Trefis: Is Netflix stock ready for single-digit growth?",
+     "u": "https://www.trefis.com/stock/nflx/articles/630547/is-netflix-stock-ready-for-single-digit-growth/2026-12-02"
     }
    ]
   },
   {
-   "ticker": "ADBE",
-   "label": "Bevaka",
-   "title": "⚡ Smart: Adobe 45 % under 200W inför rapporten 9 december",
-   "why": "Adobe ligger 45,4 % under 200W (Fire Sale) med ROE 61,9 %, PEG 0,54 och framåtblickande P/E 8,3. Senaste månadens fall på 8,7 % är sektordrivet, men vinstprognosen har sänkts något (27,51 till 27,41 dollar) och Citigroup sänkte till Sälj med riktkurs 207 dollar den 4 november. Rapporten kommer samma dag som Feds räntebesked.",
-   "levels": "Very Cheap under 449,3 USD · Cheap under 490,2 USD · 200W 408,5 USD",
-   "risk": "Marknaden prisar Adobe som en AI-förlorare och rapporten 9 december kan förstärka det.",
+   "ticker": "RMD",
+   "label": "Köpläge",
+   "title": "⚡ Smart ResMed i Very Cheap",
+   "why": "ResMed ligger 9,1 % över 200W (216,6 dollar), alltså i Very Cheap, med ROE 26,4 % och PEG 0,83. Vinstprognosen är i stort sett oförändrad (−0,03 % på 30 dagar) och aktien har rört sig lugnt (+1,7 % på en månad), i en sektor (hälsovård) som ledde börsen i onsdags.",
+   "levels": "Very Cheap under 238 dollar · Cheap under 260 · 200W 217",
+   "risk": "Canaccord sänkte rekommendationen i november och insiders har sålt aktier.",
    "sources": [
     {
-     "t": "Sidans data (universe.json, macro.json)",
+     "t": "Sidans data (universe.json)",
      "u": "https://handahama0-netizen.github.io/full-throttle/"
     },
     {
-     "t": "Wisevoter: Software Stocks Slide on Anthropic Essay",
-     "u": "https://wisevoter.com/world/us/2026/11/30/software-stocks-fall-anthropic-in-house-software"
-    },
-    {
-     "t": "Yahoo Finance: Wall Street Says AI Will Kill Adobe, Yet Shares Trade at 12x Earnings",
-     "u": "https://finance.yahoo.com/technology/ai/articles/wall-street-says-ai-kill-080949948.html"
+     "t": "Vista Partners: Dow hits 51,257, Salesforce sinks after the bell (2 dec)",
+     "u": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"
     }
    ]
   },
   {
-   "ticker": "FSLR",
+   "ticker": "WDAY",
    "label": "Bevaka",
-   "title": "⚡ Smart: First Solar köper tillbaka aktier",
-   "why": "First Solar ligger 20,3 % under 200W (Fire Sale) med ROE 18,7 %, PEG 0,25 och framåtblickande P/E 6,4. Bolaget har meddelat ett accelererat återköp för 150 miljoner dollar; vinstprognosen är i stort sett oförändrad (23,10 mot 23,09 dollar för en månad sedan) men 14 analytiker har sänkt och 8 höjt senaste 30 dagarna.",
-   "levels": "Very Cheap under 215,0 USD · Cheap under 234,5 USD · 200W 195,4 USD",
-   "risk": "Energipolitiken i Washington och svagt kassaflöde i förhållande till vinsten kan hålla aktien nere, och den är räntekänslig (−1,8 % per +0,25 i 10-årsräntan).",
+   "title": "⚡ Smart Workday nära Salesforce-smällen",
+   "why": "Workday är i Fire Sale 19,4 % under 200W (219,1 dollar) med ROE 16,3 % och PEG 0,30 till framåt-P/E 13,3. Vinstprognosen har sänkts 0,7 % på 30 dagar och fallet senaste månaden (−10,9 %) är bara delvis bolagsspecifikt (z −0,42).",
+   "levels": "Fire Sale under 219 dollar (200W) · Very Cheap under 241 · Cheap under 263",
+   "risk": "Salesforce föll cirka 10 % efter stängning på sin prognos, vilket kan smitta av sig på andra affärssystem.",
    "sources": [
     {
-     "t": "Sidans data (universe.json, macro.json)",
+     "t": "Sidans data (universe.json)",
      "u": "https://handahama0-netizen.github.io/full-throttle/"
     },
     {
-     "t": "Stocktwits: First Solar announces $150M accelerated buyback",
-     "u": "https://stocktwits.com/news-articles/markets/equity/fslr-stock-rises-overnight-first-solar-announces-150-m-share-repurchase-under-accelerated-buyback-program/cNP62aZR9o5"
-    },
-    {
-     "t": "Yahoo Finance: Washington Energy Battles Knocked First Solar Down to 8.6x Earnings",
-     "u": "https://finance.yahoo.com/energy/articles/washington-energy-battles-knocked-first-081030579.html"
+     "t": "Vista Partners: Dow hits 51,257, Salesforce sinks after the bell (2 dec)",
+     "u": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"
     }
    ]
   },
   {
-   "ticker": "NVDA",
+   "ticker": "PGR",
    "label": "Bevaka",
-   "title": "Nvidia: alla Lower Risk-krav uppfyllda men över köpzonen",
-   "why": "Nvidia uppfyller alla Lower Risk-krav (ROE 117 %, PEG 0,15) och vinstprognosen har höjts 4,3 % senaste månaden, men aktien ligger 25,2 % över 200W (Fair) efter ett fall på 28,6 % på en månad. Aktien steg 2,7 % i tisdags efter rymdplattformen med SpaceX, och Jensen Huang vittnar i senatens bankutskott på torsdag.",
-   "levels": "Very Cheap under 137,7 USD · Cheap under 150,2 USD · 200W 125,2 USD",
-   "risk": "Hög beta (2,4) och politisk osäkerhet kring Kinaexport och ett möjligt statligt ägande ger stora svängningar.",
+   "title": "⚡ Smart Progressive i Cheap",
+   "why": "Progressive ligger 17,0 % över 200W (196,3 dollar) med ROE 33,2 % och PEG 0,49. Aktien har varit stabil (−1,8 % på en månad) men vinstprognosen har sänkts 1,2 % och 14 analytiker har sänkt sina estimat senaste 30 dagarna mot 6 som höjt.",
+   "levels": "Very Cheap under 216 dollar · Cheap under 236 · 200W 196",
+   "risk": "Prognossänkningarna och en nedgradering i slutet av november kan hålla aktien tillbaka.",
    "sources": [
     {
-     "t": "Sidans data (universe.json, macro.json)",
+     "t": "Sidans data (universe.json)",
      "u": "https://handahama0-netizen.github.io/full-throttle/"
     },
     {
-     "t": "StockTitan: Stock Market Today, December 1, 2026",
-     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
+     "t": "Yahoo Finance: Progressive downgraded, Wall Street's top analyst calls",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/nike-downgraded-affirm-upgraded-wall-134559486.html"
+    }
+   ]
+  },
+  {
+   "ticker": "LIFCO-B.ST",
+   "label": "Bevaka",
+   "title": "⚡ Smart Lifco precis under 200W",
+   "why": "Lifco handlas 1,3 % under 200W (293 kr), alltså i Fire Sale, med ROE 19,5 % och PEG 0,90. Aktien har stigit 3,5 % senaste månaden, men vinstprognosen har sänkts 2,3 % och värderingen är hög med framåt-P/E 36.",
+   "levels": "Fire Sale under 293 kr (200W) · Very Cheap under 322 kr · Cheap under 352 kr",
+   "risk": "Sex prognossänkningar senaste månaden och hög värdering ger litet utrymme för besvikelser.",
+   "sources": [
+    {
+     "t": "Sidans data (universe.json)",
+     "u": "https://handahama0-netizen.github.io/full-throttle/"
     },
     {
-     "t": "Energy News/Reuters: Santa rally coming to town?",
-     "u": "https://energynews.oedigital.com/energy-markets/2026/12/01/santa-rally-coming-to-town"
-    },
-    {
-     "t": "Yahoo/Semafor: Trump serious about U.S. taking potential stake in Nvidia",
-     "u": "https://finance.yahoo.com/technology/articles/trump-serious-u-taking-potential-110648957.html"
+     "t": "Simply Wall St: Lifco may be 18% undervalued on cash flow",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/lifco-om-lifco-b-stock-211223157.html"
     }
    ]
   }
  ],
  "themes": [
   {
-   "name": "Telekom",
+   "name": "Internet & media",
    "heat": "Hetast",
-   "now": "De 8 telekomaktierna har en median på +9,3 % senaste månaden och +2,8 % senaste veckan, med framåtblickande P/E på 8,9. 62 % ligger över 200W med medianavståndet 19,7 % och prognoserna höjs svagt (+0,09 %). T-Mobile steg 15,6 % på en månad men ligger fortfarande 6,7 % under 200W.",
-   "outlook": "Bedömning: med Fed på väg att höja och en nervös marknad bör defensiva bolag med stabila kassaflöden och låg värdering fortsätta locka kapital 1 till 3 månader, men räntekänsligheten begränsar uppsidan om 10-årsräntan går över 5 %.",
-   "why": "När AI- och chipaktierna rasade i november flyttade pengar till defensiva sektorer med förutsägbara intäkter. Hedgefonderna sålde tekniksektorn hårdast och lång/kort-kvoten i teknik föll till den lägsta sedan 2016 enligt Goldman Sachs.",
+   "now": "Temat (15 aktier) har stigit med medianen 6,4 % på en månad och 4,8 % senaste veckan, men ligger fortfarande 13 % lägre på tre månader. 73 % ligger över 200W med median 40 % över, och Disney (+15,3 %), TKO (+9,9 %) och Fox (+9,4 %) leder.",
+   "outlook": "Bedömning: rekylen kan fortsätta på 1–3 månader så länge annonsmarknaden håller, men vinstprognoserna är i stort sett oförändrade (median −0,09 %), så uppgången bygger mer på värderingslyft än nya vinster.",
+   "why": "Pengar har flyttat från AI-infrastruktur till plattformsbolag och mer stabila mediebolag; Goldman ser enligt CEO Economy rotation mot bland annat Alphabet och Meta. Disney stängde i slutet av november på den högsta nivån sedan april 2022.",
    "sources": [
     {
-     "t": "Sidans data (universe.json, macro.json)",
+     "t": "Sidans data (universe.json)",
      "u": "https://handahama0-netizen.github.io/full-throttle/"
     },
     {
-     "t": "Hedgeweek: Hedge funds sell US equities for second week",
-     "u": "https://hedgeweek.com/news/hedge-funds-sell-us-equities-for-second-week-as-technology-positions-unwind"
+     "t": "24/7 Wall St: Disney closed at its highest level since April 2022",
+     "u": "https://247wallst.com/investing/2026/11/26/disney-stock-just-closed-at-its-highest-level-since-april-2022/"
+    },
+    {
+     "t": "CEO Economy: CTA and hedge fund positioning after rebound",
+     "u": "https://ceoeconomy.com/article/cta-systematic-funds-hedge-funds-positioning-after-rebound"
     }
    ]
   },
   {
-   "name": "Detaljhandel",
+   "name": "Telekom",
    "heat": "Het",
-   "now": "De 12 detaljhandelsaktierna har en median på +6,7 % på en månad och +8,1 % på tre månader, och 83 % ligger över 200W (median 19,0 %). Framåtblickande P/E är 20,3 i median. Walmart ligger 51 % över 200W (Very Expensive) medan Home Depot är i Very Cheap (6,3 %).",
-   "outlook": "Bedömning: rekordhandeln kring Black Friday stödjer temat de närmaste veckorna, men höga värderingar och svagt konsumentförtroende (Michigan 48,0) gör det känsligt för en besvikelse i julhandeln.",
-   "why": "Black Friday-handeln slog rekord enligt flera källor och Boozt höjde sin helårsprognos efter starka försäljningsdagar. Samtidigt sjönk Amazon 1,1 % i tisdags efter ett konvertibellån på 13 miljarder dollar.",
+   "now": "Telekom (8 aktier) har stigit 5,9 % i median på en månad med framåt-P/E 8,9, och 62 % ligger över 200W. Charter har stigit 32 % på en månad, T-Mobile 8,2 % och AT&T 7,6 %, medan Telia och Tele2 stigit 4,7 och 2,2 %.",
+   "outlook": "Bedömning: defensiv karaktär och låg värdering talar för fortsatt intresse om räntorna stabiliseras, men stigande räntor är en motvind för skuldtunga kabelbolag.",
+   "why": "Charter lyfte efter en ny verksamhetsmodell med mål om 2 miljarder dollar i årliga kostnadsbesparingar plus över 1 miljard i synergier från Cox. Investerare söker också defensiva bolag när hedgefonderna enligt Goldman sänkt sin risk.",
    "sources": [
     {
-     "t": "Sidans data (universe.json, macro.json)",
+     "t": "Sidans data (universe.json)",
      "u": "https://handahama0-netizen.github.io/full-throttle/"
     },
     {
-     "t": "MarketMate: Stockholmsbörsen stängde högre",
-     "u": "https://www.marketmate.se/stockholmsborsen-stangde-hogre-skf-vertevo-och-ai-rally-pa-wall-street/"
+     "t": "OptionBeast: Charter is up 38% from a 52-week low",
+     "u": "https://wp.optionbeast.com/2026/11/30/charter-is-up-38-from-a-52-week-low-costs-are-real-revenue-is-not-yet/"
     },
     {
-     "t": "Motley Fool: Black Friday 2026 Spending Just Hit a Record High",
-     "u": "https://www.fool.com/investing/2026/12/01/black-friday-2026-spending-just-hit-a-record-high-3-stocks-to-buy-now-to-profit-from-the-trend/"
+     "t": "CEO Economy: CTA and hedge fund positioning after rebound",
+     "u": "https://ceoeconomy.com/article/cta-systematic-funds-hedge-funds-positioning-after-rebound"
     }
    ]
   },
   {
-   "name": "Halvledare",
+   "name": "Halvledarutrustning",
    "heat": "Kallast",
-   "now": "De 18 halvledaraktierna har fallit 21 % i median senaste månaden men studsat 14,3 % senaste veckan. 83 % ligger ändå över 200W med ett medianavstånd på 49,7 %, så sektorn är långt från köpzonerna. Marvell föll 5,3 % efter stängning trots rekordintäkter på 3,16 miljarder dollar (+52 %).",
-   "outlook": "Bedömning: studsen kan fortsätta på kort sikt, men höga avstånd till 200W, Huangs vittnesmål och exportfrågan gör de närmaste 1 till 3 månaderna volatila; bara Nvidia uppfyller alla Lower Risk-krav.",
-   "why": "November präglades av att investerare minskade positionerna i AI-hårdvara och Nvidia, och ledningskrisen kring Huang ökade osäkerheten. Tisdagens uppgång kom efter nyheter om Nvidias rymdplattform och Cerebras inferensavtal med Nvidia.",
+   "now": "De 6 aktierna har fallit 8,1 % i median på en månad och 22,5 % på tre månader, trots en studs på 6,2 % senaste veckan. ASML (−13,7 %), Lam (−11,4 %) och Applied Materials (−10,4 %) är svagast på månaden, medan vinstprognoserna höjts (median +2,3 %).",
+   "outlook": "Bedömning: nyhetsflödet om exportregler mot Kina kan hålla sektorn volatil på 1–3 månader, men höjda prognoser gör att fallet delvis kan vara makro och politik snarare än efterfrågan.",
+   "why": "Det föreslagna MATCH Act i USA kan ytterligare begränsa försäljningen av verktyg till Kina, som stod för 28 % av Applied Materials intäkter och 35 % av Lams senaste kvartal. Chipaktierna pressades även i onsdags när Nvidias Kinaexport granskades i senaten.",
    "sources": [
     {
-     "t": "Sidans data (universe.json, macro.json)",
+     "t": "Sidans data (universe.json)",
      "u": "https://handahama0-netizen.github.io/full-throttle/"
     },
     {
-     "t": "StockTitan: Stock Market Today, December 1, 2026",
-     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
+     "t": "24/7 Wall St: China chip curbs hit equipment stocks",
+     "u": "https://247wallst.com/investing/2026/11/25/applied-materials-falls-6-despite-ubss-575-target-as-china-chip-curbs-hit-equipment-stocks-lam-research-drops-7-kla-edges-lower/"
     },
     {
-     "t": "Energy News/Reuters: Santa rally coming to town?",
-     "u": "https://energynews.oedigital.com/energy-markets/2026/12/01/santa-rally-coming-to-town"
-    },
-    {
-     "t": "Hedgeweek: Hedge funds sell US equities for second week",
-     "u": "https://hedgeweek.com/news/hedge-funds-sell-us-equities-for-second-week-as-technology-positions-unwind"
+     "t": "Vista Partners: Dow hits 51,257, Salesforce sinks after the bell (2 dec)",
+     "u": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"
     }
    ]
   },
   {
    "name": "Mjukvara",
    "heat": "Sval",
-   "now": "De 41 mjukvaruaktierna har fallit 7,9 % i median på en månad och 8,5 % på tre månader, men 59 % ligger över 200W med median 11,8 %. Här finns flest Lower Risk-kandidater i Fire Sale: Intuit (−48,5 %), Adobe (−45,4 %), Workday (−20,9 %) och Salesforce (−18,8 %). Prognoserna höjs svagt i median (+0,8 %).",
-   "outlook": "Bedömning: sektorn är billig mot historiken men saknar en utlösare; Salesforce i kväll och Adobe den 9 december avgör om oron för AI-ersättning är överdriven. MongoDB (−9,9 %) och Okta (−8,5 %) efter stängning visar att marknaden straffar även bra tillväxt.",
-   "why": "Anthropics vd Dario Amodei skrev att bolaget ersätter extern mjukvara med egna verktyg, och sex mjukvaruaktier tappade nära 12 miljarder dollar i börsvärde i måndags. Oron är att AI pressar priser och antalet licenser.",
+   "now": "Mjukvara (41 aktier) har fallit 1,1 % i median på en månad och 4,4 % på tre månader, och bara 59 % ligger över 200W. Spridningen är stor: säkerhetsbolag som Cloudflare (+24 %), Okta (+16 %) och Fortinet (+15 %) stiger medan affärssystem som Intuit (−22 %), Salesforce (−14 %) och Workday (−11 %) faller.",
+   "outlook": "Bedömning: flest Lower Risk-kandidater finns här, men Salesforce prognos tyder på fortsatt press på applikationsbolagen på kort sikt innan värderingen blir avgörande.",
+   "why": "Oron att AI-agenter tränger undan traditionell mjukvara har pressat applikationsbolagen, och Salesforce föll cirka 10 % efter stängning trots vinstslag eftersom prognosen för fjärde kvartalet var svagare än väntat. Hedgefonderna har enligt Wisevoter varit långa halvledare och korta mjukvara, en position som tappat cirka 5 % sedan början av november.",
    "sources": [
     {
-     "t": "Sidans data (universe.json, macro.json)",
+     "t": "Sidans data (universe.json)",
      "u": "https://handahama0-netizen.github.io/full-throttle/"
     },
     {
-     "t": "Wisevoter: Software Stocks Slide on Anthropic Essay",
-     "u": "https://wisevoter.com/world/us/2026/11/30/software-stocks-fall-anthropic-in-house-software"
+     "t": "Vista Partners: Dow hits 51,257, Salesforce sinks after the bell (2 dec)",
+     "u": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"
     },
     {
-     "t": "StockTitan: Stock Market Today, December 1, 2026",
-     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
+     "t": "Wisevoter: Hedge funds go net short momentum ahead of December",
+     "u": "https://wisevoter.com/world/us/2026/12/02/hedge-funds-net-short-momentum-december"
     }
    ]
   }
@@ -204,257 +202,251 @@
   {
    "ticker": "BNO",
    "label": "Varning",
-   "why": "Kort olja 10x (VT1312): Brent steg över 95 dollar i tisdags efter attacker i Hormuzsundet och BNO steg 4,3 % på dagen, vilket med 10x motsvarar ungefär 43 % förlust på en dag. BNO ligger 80 % över 200W."
+   "why": "Kort olja 10x (VT1312): Brent steg mot 96 dollar efter att tre tankfartyg gått på minor vid Hormuz och terminskontraktet steg ytterligare 1,2 % i onsdags, vilket med 10x ger runt 12 % förlust på dagen. BNO ligger 81 % över 200W."
   },
   {
    "ticker": "BNO",
    "label": "Varning",
-   "why": "Kort olja 5x (VT1319): samma oljeuppgång ger ungefär 21 % förlust på en dag med 5x, och mx-känsligheten är 8,3 % per 10 % i oljan. Geopolitiken i Hormuz driver priset, inte efterfrågan."
+   "why": "Kort olja 5x (VT1319): samma oljeuppgång ger ungefär 6 % förlust per dag med 5x och mx-känsligheten är 8,3 % per 10 % i oljan. Priset drivs av geopolitik i Hormuz, inte av efterfrågan."
   },
   {
    "ticker": "ORCL",
    "label": "Varning",
-   "why": "Oracle är 23 % under köpkursen (142,1 mot 109,2 dollar), vilket med uppskattad 4,4x hävstång är mer än produkten tål; kontrollera om den redan är utslagen. Aktien är i Fire Sale (26,8 % under 200W) och rapporten kommer 14 december."
+   "why": "Oracle står på 107,0 dollar, 25 % under 142,1 när produkten köptes, vilket med uppskattad 4,4x är mer än produkten tål; kontrollera om den är utslagen. Aktien är i Fire Sale (28 % under 200W) och rapporten kommer 14 december."
   },
   {
    "ticker": "CRWV",
    "label": "Varning",
-   "why": "CoreWeave är 38 % under köpkursen (82,1 mot 51,0 dollar), mer än en 4,6x-produkt tål, så den har sannolikt nått stopnivån. Kontrollera produktens status hos emittenten."
+   "why": "CoreWeave är 36 % under köpkursen (82,1 mot 52,6 dollar), mer än en 4,6x-produkt tål, så den har sannolikt nått stopnivån trots att aktien studsat 24 % senaste veckan. Kontrollera produktens status hos emittenten."
   },
   {
    "ticker": "CEG",
    "label": "Varning",
-   "why": "Constellation Energy är 15 % under köpet (299,0 mot 253,4 dollar), med 3,8x en uppskattad förlust kring 58 %. Aktien steg 5,7 % i tisdags och ligger i Cheap (14,9 % över 200W); nästa rapport 24 februari."
+   "why": "Constellation Energy är 13 % under köpet (299,0 mot 261,0 dollar), med 3,8x en uppskattad förlust kring 48 %, långt under stopen på −20 %. Aktien är i Cheap (18 % över 200W) och nästa rapport kommer 24 februari."
   },
   {
    "ticker": "SOFI",
    "label": "Stop nära",
-   "why": "SoFi är 12 % under köpkursen (15,7 mot 13,9 dollar), med 5,3x en uppskattad förlust kring 64 %. Aktien ligger precis i Very Cheap (2,2 % över 200W) och prognosen höjs svagt, men marginalen till produktens stopnivå är liten."
+   "why": "SoFi är 12 % under köpkursen (15,7 mot 13,9 dollar), med 5,3x en uppskattad förlust kring 62 %. Aktien ligger precis i Very Cheap (2,5 % över 200W) och steg 8 % senaste veckan, men marginalen till produktens stopnivå är liten."
   },
   {
    "ticker": "NRG",
-   "label": "Varning",
-   "why": "NRG är 5 % under köpet (107,2 mot 101,5 dollar), med 4,7x ungefär 25 % förlust, men aktien steg 5,7 % i tisdags. Den är i Very Cheap (6,8 % över 200W) men vinstprognosen har sänkts 9,4 % senaste månaden."
+   "label": "Stop nära",
+   "why": "NRG är 4 % under köpet (107,2 mot 102,8 dollar), med 4,7x ungefär 19 % förlust, nära stopen på −20 %. Aktien har stigit 13 % senaste veckan och ligger i Very Cheap (8 % över 200W)."
   },
   {
    "ticker": "AMZN",
-   "label": "Behåll",
-   "why": "Amazon ligger 0,6 % över köpkursen (262,5 mot 260,8 dollar), med 4,3x ungefär +3 %. Aktien är i Expensive (35,5 % över 200W), vinstprognosen stiger (+1,0 %) och nästa rapport kommer 4 februari; konvertibellånet på 13 miljarder dollar pressade aktien 1,1 % i tisdags."
+   "label": "Överväg vinsthemtagning",
+   "why": "Amazon står 0,4 % över köpkursen (261,9 mot 260,8 dollar), med 4,3x ungefär +2 %. Aktien ligger i Expensive (35 % över 200W), vilket är strategins säljzon, och nästa rapport kommer 4 februari."
   }
  ],
  "recap": {
-  "headline": "AI- och chipaktierna lyfte Wall Street för andra dagen medan oljan steg på attacker i Hormuz och starka data låste in en Fed-höjning den 9 december.",
+  "headline": "Salesforce föll cirka 10 % efter stängning på en svag prognos, oljan steg på minor vid Hormuz och chipaktierna pressades av granskningen av Nvidia, medan Dow nådde 51 257 på hälsovård och defensiva aktier.",
   "top3": [
    {
-    "t": "AI-studsen fortsätter efter svagt november",
-    "impact": "bullish",
-    "strength": "stor",
-    "what": "S&P 500 steg 0,83 % till 7 405, Nasdaq 1,31 % till 24 800 och Dow 0,22 % till 50 935. Nvidia steg 2,7 % efter att ha presenterat en rymdplattform med SpaceX, Cerebras steg 17 % på ett inferensavtal med Nvidia och Bloom Energy 18 %.",
-    "why": "Efter november då S&P 500 föll drygt 3 % och Nvidia en fjärdedel köper investerare tillbaka AI-vinnarna, och hedgefonderna blev nettoköpare av amerikanska aktier för första gången på fyra veckor. Rapporterna efter stängning visar dock att marknaden är kräsen: MongoDB föll 9,9 %, Okta 8,5 % och Marvell 5,3 % trots stark tillväxt.",
-    "who": "Chip, AI-servrar och kraftbolag kopplade till datacenter vinner, medan mjukvarubolag fortsatt straffas av AI-oron.",
-    "tickers": [
-     "NVDA",
-     "MRVL",
-     "MDB",
-     "OKTA",
-     "DELL",
-     "BE",
-     "CRWV",
-     "CEG"
-    ],
-    "watch": "Salesforce rapport i kväll och Jensen Huangs vittnesmål i senaten på torsdag.",
-    "sources": [
-     {
-      "t": "Motley Fool: Stock Market Today, Dec. 1",
-      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
-     },
-     {
-      "t": "StockTitan: Stock Market Today, December 1, 2026",
-      "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
-     },
-     {
-      "t": "Seeking Alpha via MyAllies: Hedge funds resume U.S. equity purchases",
-      "u": "https://news.apps.myallies.com/article/629514/hedge-funds-resume-u-s-equity-purchases-for-first-time-in-four-weeks"
-     }
-    ]
-   },
-   {
-    "t": "Oljan stiger på attacker i Hormuzsundet",
+    "t": "Salesforce faller cirka 10 % på svag prognos",
     "impact": "bearish",
     "strength": "stor",
-    "what": "Brent steg 1,3 % till 91,58 dollar på tisdagsmorgonen och över 95 dollar under dagen efter attacker mot sjöfarten i Hormuzsundet och Huthiattacker mot saudiska energianläggningar. WTI låg runt 83,5 dollar på morgonen.",
-    "why": "Dyrare olja höjer inflationen när Fed redan är på väg att höja, vilket trycker upp räntorna och pressar värderingarna. Den ökar också kostnaderna för transport och industri.",
-    "who": "Oljebolag och oljetankers vinner, medan flyg, transport och oljeshortar förlorar; Dons korta oljeprodukter påverkas direkt.",
+    "what": "Salesforce redovisade intäkter på 11,63 miljarder dollar (+13 %) och justerad vinst per aktie på 4,14 dollar mot väntade 3,44, men prognosen för fjärde kvartalet (intäkter 12,14–12,29 miljarder, vinst 3,39–3,41 dollar) var svagare än analytikerna räknat med. Aktien föll cirka 10,7 % efter stängning.",
+    "why": "Salesforce är ett av de största mjukvarubolagen och dess prognos ses som ett mått på om AI-agenter ökar eller äter upp intäkterna för traditionell mjukvara. En svagare prognos trots vinstslag förstärker oron att tillväxten avtar och kan pressa värderingarna för hela gruppen.",
+    "who": "Förlorare är applikationsmjukvara som Workday, Adobe, ServiceNow och Intuit; Snowflake steg däremot 7 % efter stängning på sin egen rapport, så marknaden skiljer på bolag.",
     "tickers": [
-     "BNO",
-     "XOM",
-     "CVX"
+     "CRM",
+     "WDAY",
+     "ADBE",
+     "NOW",
+     "INTU",
+     "SNOW"
     ],
-    "watch": "Fler attacker i Hormuz och om Saudiarabien sänker sitt januaripris som väntat.",
+    "watch": "Om Salesforce faller lika mycket i ordinarie handel och om Adobes rapport den 9 december visar samma mönster.",
     "sources": [
      {
-      "t": "Energy News/Reuters: Santa rally coming to town?",
-      "u": "https://energynews.oedigital.com/energy-markets/2026/12/01/santa-rally-coming-to-town"
+      "t": "Vista Partners: Dow hits 51,257, Salesforce sinks after the bell (2 dec)",
+      "u": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"
      },
      {
-      "t": "Business Recorder/Reuters: Oil prices extend gains on shipping attacks in Strait of Hormuz",
-      "u": "https://www.brecorder.com/news/40451697/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz"
+      "t": "StockTitan: Stock Market Today, December 2, 2026",
+      "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"
      },
      {
-      "t": "MarketMate: Stockholmsbörsen stängde högre",
-      "u": "https://www.marketmate.se/stockholmsborsen-stangde-hogre-skf-vertevo-och-ai-rally-pa-wall-street/"
+      "t": "Salesforce: Record Third Quarter Fiscal 2027 Results",
+      "u": "https://www.morningstar.com/news/business-wire/20261202602810/salesforce-delivers-record-third-quarter-fiscal-2027-results"
+     },
+     {
+      "t": "BigGo: Salesforce Q4 guidance and cRPO growth cool",
+      "u": "https://finance.biggo.com/news/a7996700-79b5-40b6-b1b6-633671b3bc45"
      }
     ]
    },
    {
-    "t": "Starka data gör Fed-höjningen nästan säker",
-    "impact": "blandad",
-    "strength": "medel",
-    "what": "ISM tillverkning låg på 55,4 i november, något över förväntan, och lediga jobb (JOLTS) låg kvar på 7,7 miljoner i oktober. 10-årsräntan steg som mest till 4,98 % och tvåårsräntan till 4,78 %.",
-    "why": "Stark industri och arbetsmarknad ger Fed utrymme att höja, och CME FedWatch prisar en höjning med 0,25 den 9 december till 95,9 % och cirka 8 % för 0,50. Bra för vinsterna men negativt för värderingen av långa tillväxtbolag.",
-    "who": "Banker och cykliska industribolag gynnas av stark ekonomi, medan räntekänsliga tillväxtbolag, fastigheter och belånade bolag pressas.",
+    "t": "Oljan stiger på minor vid Hormuz",
+    "impact": "bearish",
+    "strength": "stor",
+    "what": "Tre tankfartyg gick på minor när de lämnade Hormuzsundet enligt Irans revolutionsgardes flotta, och Brent stod på 96,33 dollar (+1,6 %) före öppning medan WTI-kontraktet för januari stängde på 87,48 dollar (+1,2 %) efter tisdagens uppgång på 4 dollar.",
+    "why": "Dyrare olja höjer inflationen i ett läge där Fed redan väntas höja räntan, vilket håller långräntorna nära 5 % och pressar värderingarna. Det slår också mot konsumenternas köpkraft och bolagens kostnader.",
+    "who": "Oljebolag som Exxon, Chevron och ConocoPhillips vinner, medan flygbolag och oljekänsliga konsumentbolag förlorar; Dons korta oljeprodukter på BNO förlorar direkt.",
     "tickers": [
-     "SPGI",
-     "JPM",
-     "CAT"
+     "XOM",
+     "CVX",
+     "COP",
+     "BNO",
+     "DAL",
+     "UAL"
     ],
-    "watch": "Jobbrapporten på fredag, där Reuters konsensus är 90 000 nya jobb.",
+    "watch": "Om sjöfarten genom Hormuz störs ytterligare och om Brent passerar 100 dollar.",
     "sources": [
      {
-      "t": "Motley Fool: Stock Market Today, Dec. 1",
-      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+      "t": "TipRanks: Wall Street weighs Buffett's passing and rising oil prices",
+      "u": "https://www.tipranks.com/news/stock-market-today-dec-2-wall-street-weighs-warren-buffetts-passing-and-rising-oil-prices"
      },
      {
-      "t": "StockTitan: Stock Market Today, December 1, 2026",
-      "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
+      "t": "Vista Partners: Dow hits 51,257, Salesforce sinks after the bell (2 dec)",
+      "u": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"
+     }
+    ]
+   },
+   {
+    "t": "Nvidia granskas och chipaktierna faller",
+    "impact": "blandad",
+    "strength": "medel",
+    "what": "Jensen Huang vittnade bakom stängda dörrar i nästan 12 timmar och lagstiftare uppgav att han medgav att vissa chip letts om till Kina; Nvidia föll 3,2 % och halvledar-ETF:en SMH 2,5 %. Samtidigt steg hälsovård 1,7 % och Dow 0,63 % till 51 257 medan Nasdaq föll 0,45 %.",
+    "why": "Nvidia är börsens största bolag och risken för hårdare exportregler hotar intäkterna från Kina för hela chipkedjan. Pengarna flyttade till defensiva sektorer, vilket gör att indexen rör sig olika: Dow stiger medan tekniktunga Nasdaq faller.",
+    "who": "Förlorare är Nvidia, Qualcomm, Intel och utrustningstillverkare med stor Kinaexponering; vinnare är hälsovård (biotek-ETF:en IBB på rekordnivå) och defensiva aktier.",
+    "tickers": [
+     "NVDA",
+     "QCOM",
+     "INTC",
+     "AMD",
+     "LRCX",
+     "AMAT",
+     "LLY"
+    ],
+    "watch": "Huangs offentliga utfrågning i senaten på torsdagen och om nya exportregler föreslås.",
+    "sources": [
+     {
+      "t": "Vista Partners: Dow hits 51,257, Salesforce sinks after the bell (2 dec)",
+      "u": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"
      },
      {
-      "t": "Energy News/Reuters: Santa rally coming to town?",
-      "u": "https://energynews.oedigital.com/energy-markets/2026/12/01/santa-rally-coming-to-town"
-     },
-     {
-      "t": "MarketIntelLabs: Fed Rate Hike Probability Nears 96%",
-      "u": "https://marketintellabs.com/research/fed-december-hike-curve-flattens-jolts-payrolls"
+      "t": "StockTitan: Stock Market Today, December 2, 2026",
+      "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"
      }
     ]
    }
   ],
   "events": [
    {
-    "date": "2026-12-01",
-    "name": "ISM tillverkning (nov)",
-    "what": "55,4, något över förväntan (55,5 i oktober).",
-    "why": "Industrin växer fortsatt snabbt, vilket stödjer vinsterna men också Feds höjning.",
+    "date": "2026-12-02",
+    "name": "ADP privata jobb (november)",
+    "what": "Privata arbetsgivare lade till 76 000 jobb mot väntade cirka 75 000, och oktober reviderades ned till 67 000 från 86 000. Lönerna steg 3,0 % för dem som stannade kvar och 4,8 % för dem som bytte jobb.",
+    "why": "I linje med förväntan, så siffran ändrar inte bilden inför fredagens jobbrapport och Feds väntade höjning; den nedreviderade oktobersiffran visar dock en svalare trend.",
     "impact": "blandad"
-   },
-   {
-    "date": "2026-12-01",
-    "name": "JOLTS lediga jobb (okt)",
-    "what": "I stort sett oförändrat på 7,7 miljoner enligt BLS; Motley Fool anger 7,74 miljoner, över prognos och högst sedan maj 2024.",
-    "why": "En stram arbetsmarknad håller uppe lönetrycket och talar för fler höjningar.",
-    "impact": "bearish"
    }
   ],
   "smart": {
-   "text": "Hedgefonderna blev nettoköpare av amerikanska aktier veckan till 26 november för första gången på fyra veckor enligt Goldman Sachs, främst via index och ETF:er snarare än enskilda aktier. Veckan till 12 november sålde de teknik hårdast och lång/kort-kvoten i teknik föll till 1,5, den lägsta sedan 2016, med pengar som flyttade från Nvidia till de stora molnbolagen. Warren Buffett avled i tisdags, 96 år; Berkshire leds redan av Greg Abel som vd och Howard Buffett som ordförande.",
+   "text": "Hedgefonderna var nettoköpare av amerikanska aktier veckan till 26 november för första gången på en månad enligt Goldmans prime-data, främst via index och ETF:er, men globalt sålde de för fjärde veckan i rad och gick in i december netto korta momentum. Systematiska fonder sålde enligt Goldman cirka 70 miljarder dollar globala aktier på en vecka, medan Nomura bedömer att CTA-signalen vänt till köp. Warren Buffett avled vid 96 års ålder och Greg Abel leder nu Berkshire med cirka 357 miljarder dollar i kassa.",
    "items": [
     {
-     "who": "Hedgefonder (Goldman Sachs Prime)",
-     "what": "Nettoköp av amerikanska aktier veckan till 26 november, första gången på fyra veckor, mest via index och ETF:er.",
+     "who": "Hedgefonder (Goldman Sachs prime)",
+     "what": "Nettoköpare av amerikanska aktier för första gången på en månad, främst index och ETF:er för femte veckan i rad; ETF-blankningen ökade cirka 19 procentenheter på en vecka, den tredje största ökningen på tio år.",
      "tickers": [],
      "sources": [
       {
-       "t": "Seeking Alpha via MyAllies: Hedge funds resume U.S. equity purchases",
-       "u": "https://news.apps.myallies.com/article/629514/hedge-funds-resume-u-s-equity-purchases-for-first-time-in-four-weeks"
+       "t": "HedgeCo: Hedge funds return to buying U.S. stocks (Goldman prime)",
+       "u": "https://hedgeco.net/news/12/2026/hedge-funds-return-to-buying-u-s-stocks-for-the-first-time-in-a-month-goldman-sachs-prime-data-show.html"
       }
      ]
     },
     {
-     "who": "Hedgefonder (Goldman Sachs Prime)",
-     "what": "Största nettoförsäljningen i teknik veckan till 12 november; lång/kort-kvoten i teknik 1,5, lägst sedan 2016. Finanssektorn såldes mest på åtta månader medan sällanköp köptes.",
-     "tickers": [
-      "NVDA"
-     ],
+     "who": "Hedgefonder, momentum",
+     "what": "Går in i december netto korta momentum, sjunde gången sedan 2016; positionen lång halvledare och kort mjukvara har tappat cirka 5 % sedan början av november och industri har blivit netto kort för första gången på ett år.",
+     "tickers": [],
      "sources": [
       {
-       "t": "Hedgeweek: Hedge funds sell US equities for second week",
-       "u": "https://hedgeweek.com/news/hedge-funds-sell-us-equities-for-second-week-as-technology-positions-unwind"
+       "t": "Wisevoter: Hedge funds go net short momentum ahead of December",
+       "u": "https://wisevoter.com/world/us/2026/12/02/hedge-funds-net-short-momentum-december"
       }
      ]
     },
     {
-     "who": "Berkshire Hathaway",
-     "what": "Berkshire meddelade kl. 18.01 amerikansk tid den 1 december att Warren Buffett avlidit, 96 år. Greg Abel är vd sedan Buffett lämnade vd-posten och Howard Buffett är styrelseordförande.",
+     "who": "CTA och systematiska fonder",
+     "what": "Goldman uppskattar att systematiska fonder sålt cirka 70 miljarder dollar globala aktier på en vecka med cirka 100 miljarder till väntat, medan Nomuras McElligott säger att CTA-signalen vänt till köp sedan S&P 500 stängt över 7 043. Aktiefonder (mutual funds) har fått in 150 miljarder dollar på en månad.",
+     "tickers": [],
+     "sources": [
+      {
+       "t": "CEO Economy: CTA and hedge fund positioning after rebound",
+       "u": "https://ceoeconomy.com/article/cta-systematic-funds-hedge-funds-positioning-after-rebound"
+      }
+     ]
+    },
+    {
+     "who": "Berkshire Hathaway (Greg Abel)",
+     "what": "Buffett avled 96 år; under Abel har Berkshire köpt Taylor Morrison för 6,8 miljarder dollar, ökat i Lennar och Alphabet och återupptagit återköpen. Kassan är cirka 356,9 miljarder dollar och A-aktien steg 0,66 % i onsdags.",
      "tickers": [
-      "BRK-B"
+      "BRK-B",
+      "LEN",
+      "GOOGL"
      ],
      "sources": [
       {
-       "t": "CBS News: Warren Buffett dies at age 96",
-       "u": "https://cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96"
+       "t": "Reuters via MarketScreener: Greg Abel on his own at Berkshire",
+       "u": "https://www.marketscreener.com/news/greg-abel-on-his-own-at-berkshire-following-warren-buffett-s-death-ce7851dcd18ef42c"
       },
       {
-       "t": "Business Standard: Berkshire's full statement and Greg Abel's tribute",
-       "u": "https://www.business-standard.com/world-news/buffett-dies-at-96-read-berkshire-s-full-statement-and-greg-abel-s-tribute-126120200130_1.html"
-      },
-      {
-       "t": "StockTitan: Stock Market Today, December 1, 2026",
-       "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
+       "t": "TipRanks: Wall Street weighs Buffett's passing and rising oil prices",
+       "u": "https://www.tipranks.com/news/stock-market-today-dec-2-wall-street-weighs-warren-buffetts-passing-and-rising-oil-prices"
       }
      ]
     }
    ],
    "sources": [
     {
-     "t": "Seeking Alpha via MyAllies: Hedge funds resume U.S. equity purchases",
-     "u": "https://news.apps.myallies.com/article/629514/hedge-funds-resume-u-s-equity-purchases-for-first-time-in-four-weeks"
+     "t": "HedgeCo: Hedge funds return to buying U.S. stocks (Goldman prime)",
+     "u": "https://hedgeco.net/news/12/2026/hedge-funds-return-to-buying-u-s-stocks-for-the-first-time-in-a-month-goldman-sachs-prime-data-show.html"
     },
     {
-     "t": "Hedgeweek: Hedge funds sell US equities for second week",
-     "u": "https://hedgeweek.com/news/hedge-funds-sell-us-equities-for-second-week-as-technology-positions-unwind"
+     "t": "Wisevoter: Hedge funds go net short momentum ahead of December",
+     "u": "https://wisevoter.com/world/us/2026/12/02/hedge-funds-net-short-momentum-december"
     },
     {
-     "t": "CBS News: Warren Buffett dies at age 96",
-     "u": "https://cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96"
+     "t": "CEO Economy: CTA and hedge fund positioning after rebound",
+     "u": "https://ceoeconomy.com/article/cta-systematic-funds-hedge-funds-positioning-after-rebound"
+    },
+    {
+     "t": "Reuters via MarketScreener: Greg Abel on his own at Berkshire",
+     "u": "https://www.marketscreener.com/news/greg-abel-on-his-own-at-berkshire-following-warren-buffett-s-death-ce7851dcd18ef42c"
     }
    ]
   }
  },
  "macro": {
-  "headline": "Inflationen stiger och Fed väntas höja den 9 december, medan dyrare olja och starka data håller räntorna nära 5 %.",
-  "fed": "Styrräntan ligger på 3,75 till 4,00 % efter höjningen i september och pausen i oktober. CME FedWatch prisar en höjning med 0,25 den 9 december till 95,9 % och omkring 8 % för 0,50, och Reuters skriver att handlare ser höjningen som klar. Frågan är nu om fler höjningar följer i januari och mars; Fed är i tyst period fram till beslutet, då nya prognoser och ordförande Warshs presskonferens kommer.",
-  "inflation": "Kärn-PCE steg till 3,3 % i oktober mot väntade 3,2 %. KPI låg på 3,7 % och kärn-KPI 2,6 % i september, och kärn-KPI har stigit cirka 0,3 % i månaden tre månader i rad. Continuum Economics räknar med KPI 3,9 % och kärn-KPI 3,0 % för november, och producentpriserna steg 6,5 % på ett år i oktober.",
-  "jobs": "Arbetslösheten var 4,1 % i oktober och ekonomin lade till 165 000 jobb. Nyanmälda arbetslösa föll till 189 000 veckan till 21 november och lediga jobb låg kvar på 7,7 miljoner. Reuters konsensus för novemberrapporten på fredag är 90 000 nya jobb.",
-  "rates": "10-årsräntan ligger på 4,93 till 4,98 % och tvåårsräntan på 4,74 till 4,78 %, så kurvan har plattats ut till cirka 0,19 procentenheter. Dollarindex steg till 104,7 och USD/SEK till 10,30. Höga räntor och stark dollar pressar värderingen av tillväxtbolag och amerikanska bolags utlandsintäkter.",
-  "risks": "En stark jobbrapport på fredag eller hög KPI den 10 december kan få marknaden att prisa in fler höjningar 2027. Fortsatta attacker i Hormuz kan driva Brent långt över 95 dollar och höja inflationen ytterligare, och osäkerheten kring Nvidia och Kinaexporten kan slå mot chipsektorn.",
-  "portfolio": "Dons korta oljeprodukter (5x och 10x) är de mest utsatta: när BNO steg 4,3 % i tisdags motsvarade det cirka 21 respektive 43 % förlust, och oljan drivs nu av geopolitik. De långa produkterna på CoreWeave och Constellation har enligt mx positiv koppling till räntan (+3,2 % och +1,4 % per +0,25 i 10-årsräntan), medan Oracle (−3,9 %) och Amazon (−3,5 % per +5 % i dollarindex) påverkas negativt av en stark dollar på bolagsnivå. Eftersom allt är dollarexponerat hjälper USD/SEK på 10,30 (upp från 10,21 för en vecka sedan) i kronor.",
-  "strategy": "Med Fed på väg att höja och 10-årsräntan nära 5 % finns de flesta köplägen i stora lönsamma bolag som redan prisats ned, främst mjukvara, sjukförsäkring och sol i Fire Sale med låga P/E. Hävstång i en miljö med räntebesked, KPI och geopolitik inom två veckor gör avståndet till stopnivån avgörande. Detta är en analys och inget råd.",
+  "headline": "Fed väntas höja räntan den 9 december när inflationen stiger, oljan blir dyrare och arbetsmarknaden håller emot, och långräntorna ligger nära 5 %.",
+  "fed": "Styrräntan ligger på 3,75–4,00 % efter höjningen i september och pausen i oktober, då Cook och Hammack röstade för ytterligare en höjning. Protokollet från oktobermötet visar att nästan alla ledamöter bedömde fler höjningar som sannolikt lämpliga. Terminsmarknaden prisar enligt Vista Partners cirka 90 % sannolikhet för en höjning med 0,25 procentenheter den 9 december och en del satsar på 0,50; Fed är i tyst period fram till beslutet med nya prognoser och ordförande Warshs presskonferens.",
+  "inflation": "KPI steg till 3,7 % i september och kärn-KPI till 2,6 %, medan kärn-PCE för oktober blev 3,3 % mot väntade 3,2 % och producentpriserna steg 6,5 % på ett år. Continuum Economics räknar med att KPI för november (10 december) stiger till 3,9 % och kärn-KPI till 3,0 %, den högsta nivån sedan september 2025, vilket talar för att Fed fortsätter höja.",
+  "jobs": "Arbetslösheten var 4,1 % i oktober och 165 000 nya jobb skapades, och nyanmälda arbetslösa föll till 189 000, den lägsta nivån sedan 1969. ADP visade 76 000 nya privata jobb i november, i linje med förväntan, och konsensus inför fredagens jobbrapport är 90 000 jobb och oförändrat 4,1 % arbetslöshet. En stark arbetsmarknad ger Fed utrymme att höja.",
+  "rates": "10-årsräntan låg på 4,93 % enligt senaste FRED-noteringen (30 november) och Vista Partners anger 5,08 % i onsdags, medan 2-årsräntan stigit till 4,74 % och kurvan planat ut till 0,19 procentenheter. Dollarindex står nära 104,8 och dollarn nära sin högsta nivå på 21 månader, och USD/SEK har stigit till 10,32. Räntor nära 5 % pressar värderingen av långsiktiga tillväxtbolag mest, vilket syns i att tekniken släpar och hälsovård leder.",
+  "risks": "En ny upptrappning i Hormuz med Brent över 100 dollar skulle höja inflationen och räntorna ytterligare. En svag jobbrapport på fredag eller ett lägre KPI än väntat kan i stället dämpa höjningsförväntningarna, medan nya exportregler mot Kina är en särskild risk för chipsektorn.",
+  "portfolio": "De korta oljeprodukterna (5x och 10x på BNO) är mest utsatta: BNO har en oljekänslighet på 8,3 % per 10 % i oljan, så varje procent uppgång i oljan ger ungefär 5 respektive 10 % förlust. Enligt mx har CoreWeave (+3,1 %) och Constellation (+1,4 % per +0,25 i 10-årsräntan) positiv koppling till räntan, medan Oracle (−4,0 %) och Amazon (−3,4 % per +5 % i dollarindex) påverkas negativt av en stark dollar på bolagsnivå. Eftersom alla innehav är i dollar ger USD/SEK på 10,32 (upp från 10,21 den 27 november och 9,81 i början av november) en viss medvind i kronor.",
+  "strategy": "Med räntor nära 5 % och en väntad Fed-höjning är det främst långsiktiga tillväxtbolag som pressats, vilket förklarar varför flera stora mjukvaru- och mediebolag hamnat i Fire Sale medan försäkring och banker ligger långt över 200W. För en hävstångsstrategi betyder hög volatilitet runt Fed, jobbrapporten och KPI att avståndet till stopnivåer blir avgörande, och följ-med-stopen på 15 % kan slå till snabbare än vanligt.",
   "calendar": [
-   {
-    "date": "2026-12-02",
-    "name": "ADP privata jobb och Salesforce rapporterar",
-    "why": "Förhandsbesked om jobbrapporten och ett test för mjukvarusektorn efter AI-oron.",
-    "key": "",
-    "exp": null
-   },
    {
     "date": "2026-12-03",
     "name": "Nyanmälda arbetslösa",
-    "why": "Senast 189 000; låga tal stärker Feds höjning.",
+    "why": "Senast 189 000, lägst sedan 1969; låga tal stärker Feds höjning.",
     "key": "claims",
     "exp": null
    },
    {
     "date": "2026-12-03",
-    "name": "Jensen Huang i senatens bankutskott och ISM tjänster",
-    "why": "Nvidias framtid och Kinaexporten av chip samt tjänstesektorns fart.",
+    "name": "Jensen Huang i offentlig senatsutfrågning",
+    "why": "Nvidias Kinaexport och risken för nya exportregler för hela chipsektorn.",
     "key": "",
     "exp": null
    },
    {
     "date": "2026-12-04",
     "name": "Jobbrapporten (nov): nya jobb",
-    "why": "Avgör storleken på Feds höjning; Reuters konsensus 90 000.",
+    "why": "Avgör tonen inför Feds beslut; konsensus 90 000 enligt FactSet och Reuters.",
     "key": "pay",
     "exp": 90
    },
@@ -463,12 +455,12 @@
     "name": "Jobbrapporten (nov): arbetslöshet",
     "why": "4,1 % i oktober; stigande arbetslöshet skulle dämpa höjningsförväntningarna.",
     "key": "unemp",
-    "exp": null
+    "exp": 4.1
    },
    {
     "date": "2026-12-09",
-    "name": "Fed räntebesked och Adobe rapporterar",
-    "why": "Höjning med 0,25 prisas till cirka 96 %; nya prognoser och Warshs presskonferens.",
+    "name": "Fed räntebesked, Adobe och Broadcom rapporterar",
+    "why": "Höjning med 0,25 prisas till cirka 90 %; nya räntebanor och Warshs presskonferens, plus AI-test från Broadcom.",
     "key": "",
     "exp": null
    },
@@ -487,40 +479,50 @@
     "exp": null
    },
    {
+    "date": "2026-12-10",
+    "name": "Costco rapporterar",
+    "why": "Mått på den amerikanska konsumenten när oljan stiger.",
+    "key": "",
+    "exp": null
+   },
+   {
     "date": "2026-12-14",
     "name": "Oracle rapporterar",
     "why": "AI-molnets orderstock och finansiering; påverkar Dons Oracle-produkt.",
+    "key": "",
+    "exp": null
+   },
+   {
+    "date": "2026-12-17",
+    "name": "Micron, Accenture och Nike rapporterar",
+    "why": "Minneschip och AI-efterfrågan, IT-konsulter och konsumentefterfrågan.",
     "key": "",
     "exp": null
    }
   ],
   "sources": [
    {
-    "t": "MarketIntelLabs: Fed Rate Hike Probability Nears 96%",
-    "u": "https://marketintellabs.com/research/fed-december-hike-curve-flattens-jolts-payrolls"
+    "t": "Federal Reserve: FOMC minutes oktober 2026",
+    "u": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm"
    },
    {
-    "t": "Energy News/Reuters: Santa rally coming to town?",
-    "u": "https://energynews.oedigital.com/energy-markets/2026/12/01/santa-rally-coming-to-town"
+    "t": "StockTitan: Jobs report preview, 90 000 jobb och 4,1 %",
+    "u": "https://www.stocktitan.net/articles/november-2026-jobs-report-preview"
    },
    {
     "t": "Continuum Economics: Preview US November CPI",
     "u": "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm"
    },
    {
-    "t": "Federal Reserve: FOMC minutes oktober",
-    "u": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm"
+    "t": "Vista Partners: Dow hits 51,257, Salesforce sinks after the bell (2 dec)",
+    "u": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"
    },
    {
-    "t": "Motley Fool: Stock Market Today, Dec. 1",
-    "u": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+    "t": "StockTitan: Stock Market Today, December 2, 2026",
+    "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"
    },
    {
-    "t": "StockTitan: Stock Market Today, December 1, 2026",
-    "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
-   },
-   {
-    "t": "Sidans data (universe.json, macro.json)",
+    "t": "Sidans makrodata (FRED, data/macro.json)",
     "u": "https://handahama0-netizen.github.io/full-throttle/"
    }
   ]
