@@ -1,73 +1,15 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "time": "08:28",
- "market": "S&P 500 steg 1,17 % till 6 974,08 i onsdags och Nasdaq 1,48 % när halvledarna studsade efter två fallande dagar: AMD +9,3 %, Micron +7,9 % efter ett minnesavtal med Apple på 8,5 miljarder dollar, Nvidia +3,4 %. Räntorna steg samtidigt, 10-årsräntan omkring 6 punkter till 4,90 %, och Brent steg 3,6 % till 86,18 dollar efter oväntat minskade amerikanska oljelager och nya attacker mot tankfartyg. I dag beslutar ECB och Bank of England, Micron rapporterar efter stängning och terminerna pekar uppåt; Riksbanken lämnade i går räntan på 2,00 %.",
+ "market": "Wall Street fick sin näst bästa dag i år i torsdags: S&P 500 steg 3,2 % till 7 196,60, Nasdaq 4,1 % och Dow 2,2 %, med Nvidia +9,3 % i spetsen och alla elva sektorer på plus, medan VIX föll 14 % till 20,4. Räntorna steg ändå, 10-årsräntan omkring 8 punkter till 4,97 %, och Brent steg 4 % till 89,66 dollar på oro för sjöfarten i Gulfen. Efter stängning föll Micron omkring 6 % trots rekordkvartal och Nike omkring 3 % på missade siffror, och i natt höjde Bank of Japan till 1,5 %; OMXS30 steg 1,1 % till 3 245 i torsdags.",
  "picks": [
-  {
-   "ticker": "NFLX",
-   "label": "Köpläge",
-   "title": "⚡ Smart: Netflix i Fire Sale med oförändrade prognoser",
-   "why": "Netflix står på 59,60 dollar, 20,6 % under 200W (75,03) i Fire Sale, med ROE 53 %, PEG 0,67 och framåtriktat P/E 15,9. Vinstprognosen för nästa år är i stort sett oförändrad på 30 dagar (3,77 till 3,76 dollar) trots att aktien fallit 7,4 % bolagsspecifikt senaste månaden, medan sektorn steg 7,8 %. Bill Ackman ökade sitt innehav med nästan 18 % under tredje kvartalet enligt 13F.",
-   "levels": "Very Cheap under 82,53 $ · Cheap under 90,03 $ · 200W 75,03 $",
-   "risk": "Oron för prenumerantväxten och hårdare brittiska streamingregler kan hålla nere aktien fram till rapporten 21 januari.",
-   "sources": [
-    {
-     "t": "Dons aktiesida (universe.json, detaljdata)",
-     "u": "https://handahama0-netizen.github.io/full-throttle/"
-    },
-    {
-     "t": "MarketScreener: what the big investors bought and sold (Q3 13F)",
-     "u": "https://www.marketscreener.com/news/berkshire-ackman-druckenmillera-what-the-big-investors-bought-and-sold-ce785eddd98efe22"
-    }
-   ]
-  },
-  {
-   "ticker": "CRM",
-   "label": "Köpläge",
-   "title": "Salesforce: kursras men höjda vinstprognoser",
-   "why": "Salesforce har fallit 27 % på en månad, varav 25 % bolagsspecifikt (z −1,8), och står 34,5 % under 200W i Fire Sale. Samtidigt har vinstprognosen för nästa år höjts från 16,02 till 16,10 dollar med 25 uppjusteringar mot 13 sänkningar senaste veckan, vilket ser ut som en överreaktion. ROE 19 %, PEG 0,33 och framåtriktat P/E 9,7.",
-   "levels": "Very Cheap under 263,22 $ · Cheap under 287,15 $ · 200W 239,29 $",
-   "risk": "Marknaden fruktar att AI-agenter urholkar licensmodellen per användare, och den oron kan pressa hela applikationsmjukvaran längre.",
-   "sources": [
-    {
-     "t": "Dons aktiesida (universe.json, detaljdata)",
-     "u": "https://handahama0-netizen.github.io/full-throttle/"
-    }
-   ]
-  },
-  {
-   "ticker": "NVDA",
-   "label": "Köpläge",
-   "title": "Nvidia: precis under 200W med stigande prognoser",
-   "why": "Nvidia står på 123,28 dollar, 2,1 % under 200W (125,95), efter att ha nått en 52-veckorsbotten strax över 118 dollar. Månadens fall på 21 % är till största delen marknad (−14,5 %), medan vinstprognosen höjts 4,8 % på 30 dagar med 41 uppjusteringar mot 4 sänkningar; ROE 117 %, PEG 0,14 och framåtriktat P/E 7,4. Aktien steg 3,4 % i går när Bloomberg rapporterade att Anthropic förhandlar om att köpa Nvidia-chip för omkring 17 miljarder dollar, och David Tepper ökade innehavet med 31 % i tredje kvartalet.",
-   "levels": "Very Cheap under 138,55 $ · Cheap under 151,15 $ · 200W 125,95 $",
-   "risk": "Motstridiga uppgifter om chipexport till Kina och hög ränte- och marknadskänslighet kan ge fortsatt stora svängningar.",
-   "sources": [
-    {
-     "t": "Dons aktiesida (universe.json, detaljdata)",
-     "u": "https://handahama0-netizen.github.io/full-throttle/"
-    },
-    {
-     "t": "Vista Global: Stocks rebound as chips roar back",
-     "u": "https://vistapglobal.com/stocks-rebound-as-chips-roar-back-sp-500-gains-1-17-on-december-16-2026-aapl-4ag-amd-amzn-ant-dis-eprx-googl-hl-jbl-modd-mu-nvda-panw-pltr-ser-spcx-tsla/"
-    },
-    {
-     "t": "Goodreturns: Nasdaq futures, Micron och Accenture på torsdag",
-     "u": "https://www.goodreturns.in/news/us-stock-market-nasdaq-futures-jump-3-s-p-500-up-1-5-can-dow-jones-recover-2026-losses-wall-street-1554639.html"
-    },
-    {
-     "t": "MarketScreener: what the big investors bought and sold (Q3 13F)",
-     "u": "https://www.marketscreener.com/news/berkshire-ackman-druckenmillera-what-the-big-investors-bought-and-sold-ce785eddd98efe22"
-    }
-   ]
-  },
   {
    "ticker": "RMD",
    "label": "Köpläge",
-   "title": "ResMed: stabil kvalitet i Very Cheap",
-   "why": "ResMed står på 237,42 dollar, 9,5 % över 200W i Very Cheap, med ROE 26 %, PEG 0,83 och framåtriktat P/E 17,9. Vinstprognosen är stabil (13,23 till 13,25 dollar på 30 dagar) och kursen har rört sig sidledes senaste månaden. Rapport 28 januari.",
+   "title": "⚡ Smart: ResMed i Very Cheap med stabila prognoser",
+   "why": "ResMed har Smart-signal och står på 237,42 dollar, 9,5 % över 200W (216,91) i Very Cheap, med ROE 26 %, PEG 0,82 och framåtriktat P/E 17,9. Vinstprognosen för nästa år är oförändrad (13,23 till 13,25 dollar på 30 dagar) och månadens rörelse är nära noll (−0,3 %, z 0,26), så aktien har hållit emot när marknaden föll. Beta mot marknaden är bara 0,41.",
    "levels": "Very Cheap under 238,60 $ · Cheap under 260,29 $ · 200W 216,91 $",
-   "risk": "Canaccord sänkte till Hold i november och aktien ligger precis vid gränsen mellan Very Cheap och Cheap.",
+   "risk": "Canaccord sänkte till Hold i november och oro för att GLP-1-läkemedel minskar efterfrågan på sömnapnéutrustning kan komma tillbaka.",
    "sources": [
     {
      "t": "Dons aktiesida (universe.json, detaljdata)",
@@ -77,33 +19,83 @@
   },
   {
    "ticker": "CRDO",
-   "label": "Bevaka",
-   "title": "Credo: AI-nätverk med höjda prognoser, nära Cheap-gränsen",
-   "why": "Credo steg 9,9 % i går till 92,63 dollar efter att Jabil höjt sin prognos och väntar AI-intäkter på 27,6 miljarder dollar, upp 92 %. Aktien är i Cheap 15,5 % över 200W med ROE 29 %, PEG 0,15, och vinstprognosen höjts med 12 uppjusteringar mot 4 sänkningar senaste veckan; Terry Smith tog en liten ny position i tredje kvartalet.",
+   "label": "Köpläge",
+   "title": "⚡ Smart: Credo, AI-nätverk med höjda prognoser i Cheap",
+   "why": "Credo har Smart-signal och står i Cheap 15,5 % över 200W (80,23 dollar) efter ett fall på 23 % på en månad som nästan helt är marknad (−20,7 %), inte bolagsspecifikt (z −0,12). ROE 29 %, PEG 0,17 och framåtriktat P/E 10,9, och vinstprognosen för nästa år har höjts 1,6 % på 30 dagar (9,71 till 9,87 dollar). Torsdagens AI-rally med Nvidia +9 % och rapporter om att Anthropic förhandlar om chip för 17 miljarder dollar gynnar hela AI-nätverkskedjan.",
    "levels": "Very Cheap under 88,25 $ · Cheap under 96,28 $ · 200W 80,23 $",
-   "risk": "Hög beta och stort ränteberoende: månadens fall på 23 % var nästan helt marknadsdrivet.",
+   "risk": "Beta 3,5 mot marknaden gör att aktien rör sig kraftigt åt båda hållen, och Microns svaga efterhandel visar att AI-förväntningarna är högt ställda.",
    "sources": [
     {
      "t": "Dons aktiesida (universe.json, detaljdata)",
      "u": "https://handahama0-netizen.github.io/full-throttle/"
     },
     {
-     "t": "Vista Global: Stocks rebound as chips roar back",
-     "u": "https://vistapglobal.com/stocks-rebound-as-chips-roar-back-sp-500-gains-1-17-on-december-16-2026-aapl-4ag-amd-amzn-ant-dis-eprx-googl-hl-jbl-modd-mu-nvda-panw-pltr-ser-spcx-tsla/"
-    },
-    {
-     "t": "MarketScreener: what the big investors bought and sold (Q3 13F)",
-     "u": "https://www.marketscreener.com/news/berkshire-ackman-druckenmillera-what-the-big-investors-bought-and-sold-ce785eddd98efe22"
+     "t": "Yahoo Finance live: Nasdaq soars 4%, Nvidia leads tech rally",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
     }
    ]
   },
   {
-   "ticker": "INTU",
+   "ticker": "NVDA",
+   "label": "Köpläge",
+   "title": "Nvidia: från under 200W till kraftig studs",
+   "why": "Nvidia stängde onsdagen på 123,28 dollar, 2,1 % under 200W (125,95) i Fire Sale, och steg 9,3 % i torsdags enligt AP, vilket räknat enkelt lyfter aktien strax över 200W. Vinstprognosen för nästa år har höjts 4,8 % på 30 dagar (15,86 till 16,62 dollar) med ROE 117 %, PEG 0,14 och framåtriktat P/E 8,3. Studsen drevs av uppgifter om att Anthropic förhandlar om Nvidia-hårdvara för omkring 17 miljarder dollar och av att Lutnick-förhöret sågs som att det minskade trycket på bolaget.",
+   "levels": "Very Cheap under 138,55 $ · Cheap under 151,15 $ · 200W 125,95 $",
+   "risk": "Exportfrågan mot Kina och smugglingsanklagelserna är olösta, och aktien har beta 2,5 mot marknaden.",
+   "sources": [
+    {
+     "t": "Dons aktiesida (universe.json, detaljdata)",
+     "u": "https://handahama0-netizen.github.io/full-throttle/"
+    },
+    {
+     "t": "AP via Yahoo Finance: How major US stock indexes fared 12/17/2026",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"
+    },
+    {
+     "t": "Yahoo Finance live: Nasdaq soars 4%, Nvidia leads tech rally",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+    }
+   ]
+  },
+  {
+   "ticker": "CRM",
+   "label": "Köpläge",
+   "title": "Salesforce: kursras men höjda vinstprognoser",
+   "why": "Salesforce har fallit 27 % på en månad, varav 25 % bolagsspecifikt (z −1,8), och står 34,5 % under 200W (239,29 dollar) i Fire Sale. Samtidigt har vinstprognosen för nästa år höjts från 16,02 till 16,10 dollar på 30 dagar, vilket ser ut som en överreaktion snarare än fundamentalt motiverat. ROE 19 %, PEG 0,32 och framåtriktat P/E 9,9.",
+   "levels": "Under 200W (Fire Sale) · Very Cheap under 263,22 $ · Cheap under 287,15 $ · 200W 239,29 $",
+   "risk": "Oron för att AI-agenter ersätter licenser per användare kan pressa hela abonnemangsmjukvaran längre än prognoserna visar; aktien fick nyligen en säljrekommendation.",
+   "sources": [
+    {
+     "t": "Dons aktiesida (universe.json, detaljdata)",
+     "u": "https://handahama0-netizen.github.io/full-throttle/"
+    },
+    {
+     "t": "24/7 Wall St: Salesforce down 57% and just got a sell rating",
+     "u": "https://247wallst.com/investing/2026/12/17/salesforce-stock-is-down-57-and-just-got-a-sell-rating/"
+    }
+   ]
+  },
+  {
+   "ticker": "UHS",
    "label": "Bevaka",
-   "title": "Intuit: halva vägen under 200W, prognoserna vacklar",
-   "why": "Intuit står på 269,89 dollar, 49 % under 200W i Fire Sale, efter ett fall på 22 % på en månad som nästan helt är bolagsspecifikt (z −1,37). ROE 26 %, PEG 0,85 och framåtriktat P/E 10,4 ser billigt ut, men vinstprognosen har sänkts något (26,04 till 25,90 dollar) med 14 sänkningar mot 11 höjningar på 30 dagar.",
-   "levels": "Very Cheap under 583,62 $ · Cheap under 636,68 $ · 200W 530,56 $",
-   "risk": "Så länge prognoserna sjunker kan fallet vara delvis fundamentalt motiverat.",
+   "title": "⚡ Smart: Universal Health i Very Cheap, prognoserna sänks lite",
+   "why": "Universal Health Services har Smart-signal och står på 182,75 dollar, 5 % över 200W (174,02) i Very Cheap, med ROE 20 %, PEG 0,55 och framåtriktat P/E 7,9. Vinstprognosen för nästa år har dock sänkts 0,8 % på 30 dagar och 4,8 % på 60 dagar (23,96 till 22,81 dollar), och månadens fall på 7,5 % är mest bolagsspecifikt (z −0,68). Bolaget har sålt ett sjukhus för 500 miljoner dollar och RBC höjde riktkursen till 207 dollar i november.",
+   "levels": "Very Cheap under 191,42 $ · Cheap under 208,82 $ · 200W 174,02 $",
+   "risk": "Fortsatt sänkta prognoser kring ersättningar inom amerikansk sjukvård kan driva aktien mot 200W.",
+   "sources": [
+    {
+     "t": "Dons aktiesida (universe.json, detaljdata)",
+     "u": "https://handahama0-netizen.github.io/full-throttle/"
+    }
+   ]
+  },
+  {
+   "ticker": "LIFCO-B.ST",
+   "label": "Bevaka",
+   "title": "⚡ Smart: Lifco precis vid 200W",
+   "why": "Lifco har Smart-signal och står på 296,20 kr, bara 0,8 % över 200W (294,00 kr) i Very Cheap, med ROE 19 % och PEG 0,93. Kursen har stigit 3,3 % på en månad mot en svagare marknad (z 0,71), men vinstprognosen för nästa år har sänkts från 10,66 till 10,49 kr på 30 dagar och från 11,42 på 60 dagar. Värderingen är fortsatt hög med framåtriktat P/E omkring 37 enligt datan.",
+   "levels": "Very Cheap under 323,40 kr · Cheap under 352,80 kr · 200W 294,00 kr",
+   "risk": "En stängning under 200W samtidigt som prognoserna sänks skulle tala för att fallet är fundamentalt.",
    "sources": [
     {
      "t": "Dons aktiesida (universe.json, detaljdata)",
@@ -116,93 +108,105 @@
   {
    "name": "Hårdvara & nätverk",
    "heat": "Hetast",
-   "now": "Temats 30 aktier har stigit 1,6 % i median senaste månaden, mest av alla teman, och 86 % ligger över 200W med medianavstånd 53 %. Vinstprognoserna höjs (median +0,6 % på 30 dagar) och framåtriktat P/E är 14,9; Cisco +27 %, Western Digital +24 % och Jabil +17 % leder.",
-   "outlook": "Bedömning: styrkan bör hålla i 1–3 månader så länge AI-kunderna fortsätter beställa, men det stora avståndet till 200W gör temat sårbart om Microns rapport i kväll eller nästa vecka gör besviket.",
-   "why": "Jabil höjde årsprognosen till 50,4 miljarder dollar i intäkter och väntar AI-intäkter på 27,6 miljarder dollar, upp 92 %. Apple och Micron tecknade ett avtal på 8,5 miljarder dollar om minnestillverkning i USA, vilket lyfte hela minneskedjan.",
+   "now": "Temats 31 aktier har stigit 1,8 % i median senaste månaden, mest av alla teman, och 87 % ligger över 200W med medianavstånd 51 %. Vinstprognoserna höjs mest av alla teman (median +0,6 % på 30 dagar) och framåtriktat P/E är 16,7; Cisco +27 %, Western Digital +24 % och Jabil +16 % leder.",
+   "outlook": "Bedömning: styrkan kan hålla i 1–3 månader så länge AI-beställningarna fortsätter, men Microns fall efter rapporten visar att marknaden kräver mer än bara slagna förväntningar och det stora avståndet till 200W gör temat sårbart.",
+   "why": "Torsdagens AI-rally drevs av uppgifter om att Anthropic förhandlar om Nvidia-hårdvara för omkring 17 miljarder dollar. Micron slog prognoserna med intäkter på 63,6 miljarder dollar, men aktien föll omkring 6 % efter stängning när guidningen bara låg strax över förväntan och tillväxten väntas avta.",
    "sources": [
     {
      "t": "Dons aktiesida (universe.json, detaljdata)",
      "u": "https://handahama0-netizen.github.io/full-throttle/"
     },
     {
-     "t": "Vista Global: Stocks rebound as chips roar back",
-     "u": "https://vistapglobal.com/stocks-rebound-as-chips-roar-back-sp-500-gains-1-17-on-december-16-2026-aapl-4ag-amd-amzn-ant-dis-eprx-googl-hl-jbl-modd-mu-nvda-panw-pltr-ser-spcx-tsla/"
+     "t": "Yahoo Finance live: Nasdaq soars 4%, Nvidia leads tech rally",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
     },
     {
-     "t": "Eurasia Business News: Stock market at close Dec 16",
-     "u": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+     "t": "TradingKey: Micron slides post-earnings",
+     "u": "https://www.tradingkey.com/analysis/stocks/us-stocks/262353664-micron-slides-post-earnings-investors-weigh-memory-cycle-risks-tradingkey"
     }
    ]
   },
   {
    "name": "Internet & media",
    "heat": "Het",
-   "now": "Temats 15 aktier har stigit 1,4 % i median senaste månaden men ligger 13 % lägre på tre månader; 85 % är över 200W med medianavstånd 28 %. TKO +17 %, Meta +8 % och Disney +7 % har lett, medan Alphabet fallit 6 %.",
-   "outlook": "Bedömning: relativt stark tack vare lågt ränteberoende och stabila prognoser, men temat följer börsen om räntorna fortsätter upp.",
-   "why": "Reklam- och underhållningsbolagen har inte samma finansieringsbehov som AI-infrastrukturen och har därför klarat räntehöjningarna bättre. Alphabet lanserade cybersäkerhetsmodellen Gemini Titanium men ska samtidigt betala 1 miljard dollar till FTC.",
+   "now": "Temats 19 aktier har stigit 0,1 % i median senaste månaden, bland de bästa, och 74 % ligger över 200W med medianavstånd 26 %. TKO +17 %, Meta +8 % och Disney +7 % har lett, medan Alphabet fallit 6 % och Netflix 2 %.",
+   "outlook": "Bedömning: relativt stark tack vare stabila prognoser och lägre ränteberoende än AI-infrastrukturen, men temat följer börsen om räntorna fortsätter upp.",
+   "why": "Reklam- och underhållningsbolagen har inte samma finansieringsbehov som AI-infrastrukturen. Netflix har bekräftat ett avtal om VM-sändningsrätter i USA, och Google ska betala 1 miljard dollar i FTC-böter.",
    "sources": [
     {
      "t": "Dons aktiesida (universe.json, detaljdata)",
      "u": "https://handahama0-netizen.github.io/full-throttle/"
     },
     {
-     "t": "Vista Global: Stocks rebound as chips roar back",
-     "u": "https://vistapglobal.com/stocks-rebound-as-chips-roar-back-sp-500-gains-1-17-on-december-16-2026-aapl-4ag-amd-amzn-ant-dis-eprx-googl-hl-jbl-modd-mu-nvda-panw-pltr-ser-spcx-tsla/"
+     "t": "Yahoo Finance live: Nasdaq soars 4%, Nvidia leads tech rally",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+    },
+    {
+     "t": "AFP via Yahoo: Netflix confirms deal for World Cup US broadcasting rights",
+     "u": "https://finance.yahoo.com/media-advertising/articles/netflix-confirms-deal-world-cup-230330555.html"
     }
    ]
   },
   {
    "name": "Mjukvara",
    "heat": "Neutral",
-   "now": "Temats 41 aktier har fallit 2,6 % i median på en månad, men skillnaden är enorm: cybersäkerhet som Palo Alto +44 %, Fortinet +41 % och Zscaler +37 % mot Salesforce −27 %, Intuit −22 % och Workday −17 %. Här finns flest Lower Risk-kandidater; medianavståndet till 200W är bara 5,6 % och prognoserna höjs något (+0,2 %).",
-   "outlook": "Bedömning: cybersäkerheten har momentum men är dyr, medan applikationsbolagen kan stabiliseras om prognoserna fortsätter hålla; en vändning kräver troligen lugnare räntor.",
-   "why": "Jamie Dimon säger att cyberrisken ökat tiofalt efter Anthropics Mythos-modell, och bankerna ökar sina cyberbudgetar. Samtidigt säljs abonnemangsmjukvara på oro för att AI-agenter ersätter licenser per användare.",
+   "now": "Temats 41 aktier har fallit 2,6 % i median på en månad och medianavståndet till 200W är bara 5,6 %; 54 % ligger över 200W. Här finns flest Lower Risk-kandidater, bland dem Salesforce, Intuit och Workday i Fire Sale, och vinstprognoserna höjs ändå något (median +0,15 % på 30 dagar).",
+   "outlook": "Bedömning: applikationsbolagen kan stabiliseras om prognoserna fortsätter hålla, men en tydlig vändning kräver troligen lugnare räntor.",
+   "why": "Abonnemangsmjukvara säljs på oro för att AI-agenter ersätter licenser per användare, och flera investerare har offentligt sålt Salesforce och Intuit. Samtidigt köpte Atlassians vd aktier i bolaget för 1,7 miljoner dollar enligt en insideranmälan 18 december.",
    "sources": [
     {
      "t": "Dons aktiesida (universe.json, detaljdata)",
      "u": "https://handahama0-netizen.github.io/full-throttle/"
     },
     {
-     "t": "JournalArta: Bank stocks slide into bear market",
-     "u": "https://journalarta.com/en/2026/12/16/bank-stocks-bear-market-cyber-risk-fed-hikes/"
+     "t": "AlphaYou: trades filed Dec 18, 2026",
+     "u": "https://alphayou.net/moves/2026-12-18"
+    },
+    {
+     "t": "Benzinga: Joseph Carlson dumps Salesforce, Intuit",
+     "u": "https://www.benzinga.com/markets/prediction-markets/26/12/64200037/joseph-carlson-salesforce-intuit-meta"
     }
    ]
   },
   {
    "name": "Banker",
    "heat": "Kallast",
-   "now": "Temats 20 aktier har fallit 13,4 % i median på en månad och 14,9 % på tre månader, sämst av alla teman. KBW-bankindex låg 22,1 % under augustitoppen den 11 december; Capital One, Goldman Sachs och Bank of America är ned omkring 30–34 % från toppen, men 95 % av bankerna ligger fortfarande över 200W och framåtriktat P/E är 9,0.",
-   "outlook": "Bedömning: pressen kan fortsätta fram till JPMorgans rapport 14 januari, men Bespoke noterar att bankbjörnmarknader historiskt varat i median 55 handelsdagar och KBW handlas till 9,7 gånger vinsten mot omkring 12 i snitt.",
-   "why": "Feds höjning till 4,00–4,25 % och väntade höjningar 2027 väcker oro för kreditförluster, samtidigt som avmattningen i AI-finansiering slår mot avgifter och utlåning. Cyberrisken och en påstådd dataläcka hos Huntington har förstärkt försäljningen.",
+   "now": "Temats 20 aktier har fallit 13,4 % i median på en månad och 14,9 % på tre månader, sämst av alla teman. Ändå ligger 95 % över 200W med medianavstånd 17 %, framåtriktat P/E är 9,2 och prognoserna sänks bara lite (median −0,1 % på 30 dagar).",
+   "outlook": "Bedömning: pressen kan fortsätta fram till bankernas rapporter i mitten av januari, men låg värdering och stabila prognoser gör temat känsligt för en snabb rekyl om kreditoron lättar.",
+   "why": "Feds höjning till 4,00–4,25 % och väntade höjningar 2027 väcker oro för kreditförluster, och kreditspreaden för högriskobligationer har vidgats från 3,55 till 3,89 procentenheter på två veckor. JPMorgan har fallit 14 % och Bank of America 10 % på en månad.",
    "sources": [
     {
      "t": "Dons aktiesida (universe.json, detaljdata)",
      "u": "https://handahama0-netizen.github.io/full-throttle/"
     },
     {
-     "t": "FinanceFeeds: Bank stocks enter a bear market",
-     "u": "https://financefeeds.com/bank-stocks-bear-market-goldman-bofa-capital-one/"
+     "t": "Dons aktiesida (macro.json)",
+     "u": "https://handahama0-netizen.github.io/full-throttle/"
     },
     {
-     "t": "JournalArta: Bank stocks slide into bear market",
-     "u": "https://journalarta.com/en/2026/12/16/bank-stocks-bear-market-cyber-risk-fed-hikes/"
+     "t": "Reuters via Investing.com: brokerages expect Fed hikes in 2027",
+     "u": "https://investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5089590"
     }
    ]
   },
   {
    "name": "Energi",
    "heat": "Sval",
-   "now": "Temats 22 aktier har fallit 10,3 % i median på en månad och 14,9 % på tre månader, och prognoserna sänks mest av alla teman (median −1,8 % på 30 dagar). Exxon −12 %, Chevron −11 % och ConocoPhillips −12 % på en månad; framåtriktat P/E 11.",
-   "outlook": "Bedömning: svagt så länge marknaden räknar med överskott 2027, men attackerna mot tankfartyg kan ge snabba uppgångar som i går.",
-   "why": "IEA räknar med att utbudet överstiger efterfrågan med 2,5 miljoner fat per dag nästa år, och Kinas raffinering och Indiens import minskar. I går steg oljan ändå mer än 3 % på oväntat minskade amerikanska lager och nya attacker nära Basra.",
+   "now": "Temats 22 aktier har fallit 10,3 % i median på en månad och 14,9 % på tre månader, och prognoserna sänks mest av alla teman (median −1,9 % på 30 dagar). Exxon −12 %, Chevron −10 % och ConocoPhillips −12 % på en månad; framåtriktat P/E 11,3.",
+   "outlook": "Bedömning: svagt så länge marknaden räknar med överskott 2027, men attackerna mot tankfartyg ger snabba uppgångar som de senaste två dagarna.",
+   "why": "IEA räknar med ett överskott på 2,5 miljoner fat per dag nästa år. Brent steg ändå 3,6 % i onsdags och 4,0 % till 89,66 dollar i torsdags på attacker mot tankfartyg och oro för förseningar i leveranserna.",
    "sources": [
     {
      "t": "Dons aktiesida (universe.json, detaljdata)",
      "u": "https://handahama0-netizen.github.io/full-throttle/"
     },
     {
-     "t": "Reuters via Euronext: Oil prices rise more than 2%",
-     "u": "https://live.euronext.com/en/financial-news/oil-prices-rise-more-2-us-crude-stock-draw-middle-east-tanker-attacks"
+     "t": "Business Recorder/Reuters: Oil settles 3pc higher on ME tanker attacks",
+     "u": "https://www.brecorder.com/news/40454008/oil-settles-3pc-higher-on-me-tanker-attacks"
+    },
+    {
+     "t": "House of Saud: Brent holds near $90 after 4% rally",
+     "u": "https://houseofsaud.com/brent-near-90-after-four-percent-oil-rally-december-2026"
     }
    ]
   }
@@ -211,224 +215,214 @@
   {
    "ticker": "BNO",
    "label": "Varning",
-   "why": "Kort olja 5x (VT1319): Brent steg 3,6 % till 86,18 dollar i går, vilket räknat enkelt ger omkring −18 % i produkten på en dag. BNO ligger 64 % över 200W i Very Expensive och varje procent uppgång i oljan kostar omkring 5 %."
-  },
-  {
-   "ticker": "ORCL",
-   "label": "Varning",
-   "why": "Oracle steg 3,8 % till 112,42 dollar men ligger 21 % under 142,06 vid inläggningen, vilket med 4,4x räknat enkelt är nästan hela produktvärdet; kontrollera status hos emittenten. Aktien är i Fire Sale 25 % under 200W, och David Tepper tog en ny position i tredje kvartalet."
-  },
-  {
-   "ticker": "AMZN",
-   "label": "Stop nära",
-   "why": "Amazon står på 250,29 dollar, 4 % under 260,79 vid inläggningen, vilket med 4,3x ger omkring −17 % sedan dess och runt −5 % från köpet, så en följ-med-stop 15 % under toppen är troligen passerad. Aktien är i Fair 28 % över 200W med rapport 4 februari."
-  },
-  {
-   "ticker": "SOFI",
-   "label": "Varning",
-   "why": "SoFi står på 11,98 dollar, 24 % under 15,74 vid inläggningen, vilket med 5,3x räknat enkelt överstiger hela produktvärdet. Aktien har fallit 19 % på en månad, ligger 12 % under 200W och pressas av björnmarknaden i banker; rapport 29 januari."
-  },
-  {
-   "ticker": "NRG",
-   "label": "Stop nära",
-   "why": "NRG steg 2,8 % till 103,80 dollar och +10 % på en månad, men ligger 3 % under 107,19 vid inläggningen, vilket med 4,7x ger omkring −15 % sedan dess och ungefär +2 % från köpet. Aktien är i Very Cheap 8 % över 200W och har lågt ränteberoende."
-  },
-  {
-   "ticker": "CEG",
-   "label": "Varning",
-   "why": "Constellation steg 4,0 % till 252,00 dollar men ligger 16 % under 299,04 vid inläggningen, vilket med 3,8x räknat enkelt ger omkring −60 %. Aktien är i Cheap 13 % över 200W med rapport 24 februari."
-  },
-  {
-   "ticker": "CRWV",
-   "label": "Varning",
-   "why": "CoreWeave steg 14 % till 47,16 dollar i går men ligger 43 % under 82,13 vid inläggningen, mer än en 4,6x-produkt tål räknat enkelt. Aktien har störst ränteberoende i portföljen (3,6 % per kvarts procentenhet i 10-årsräntan)."
+   "why": "Kort olja 5x (VT1319): Brent steg 4,0 % till 89,66 dollar i torsdags efter +3,6 % dagen innan, vilket räknat enkelt ger omkring −20 % i produkten på en dag. BNO ligger 64 % över 200W i Very Expensive och varje procent uppgång i oljan kostar omkring 5 %."
   },
   {
    "ticker": "BNO",
    "label": "Varning",
-   "why": "Kort olja 10x (VT1312): oljans uppgång på 3,6 % i går motsvarar räknat enkelt omkring −36 % i produkten och raderar mer än förra dagens vinst. Tankerattackerna nära Basra och i Gulfen fortsätter och varje procent uppgång i oljan kostar omkring 10 %."
+   "why": "Kort olja 10x (VT1312): oljans uppgång på 4 % i torsdags motsvarar räknat enkelt omkring −40 % i produkten, efter omkring −36 % dagen innan. Kontrollera produktens status hos emittenten; attackerna mot tankfartyg fortsätter."
+  },
+  {
+   "ticker": "ORCL",
+   "label": "Varning",
+   "why": "Oracle stod på 112,42 dollar vid onsdagens stängning, 21 % under 142,06 vid inläggningen, vilket med 4,4x räknat enkelt är nästan hela produktvärdet; kontrollera status hos emittenten. Aktien är i Fire Sale 25 % under 200W med rapport 11 mars."
+  },
+  {
+   "ticker": "AMZN",
+   "label": "Stop nära",
+   "why": "Amazon stod på 250,29 dollar, 4 % under 260,79 vid inläggningen, vilket med 4,3x räknat enkelt ger omkring −5 % från köpet och en följ-med-stop 15 % under toppen är troligen passerad. Torsdagens Nasdaq-rally på 4 % kan ha lyft aktien; Fair-zon 28 % över 200W, rapport 4 februari."
+  },
+  {
+   "ticker": "SOFI",
+   "label": "Varning",
+   "why": "SoFi stod på 11,98 dollar, 24 % under 15,74 vid inläggningen, vilket med 5,3x räknat enkelt överstiger hela produktvärdet. Aktien har fallit 19 % på en månad och ligger 12 % under 200W; rapport 29 januari."
+  },
+  {
+   "ticker": "NRG",
+   "label": "Stop nära",
+   "why": "NRG stod på 103,80 dollar, 3 % under 107,19 vid inläggningen, vilket med 4,7x räknat enkelt ger omkring +2 % från köpet efter en topp på omkring +20 %. Aktien är i Very Cheap 8 % över 200W och har lågt ränteberoende (0,4 % per kvarts procentenhet)."
+  },
+  {
+   "ticker": "CEG",
+   "label": "Varning",
+   "why": "Constellation stod på 252,00 dollar, 16 % under 299,04 vid inläggningen, vilket med 3,8x räknat enkelt ger omkring −57 %. Aktien är i Cheap 13 % över 200W med rapport 24 februari och är räntekänslig (1,9 % per kvarts procentenhet)."
+  },
+  {
+   "ticker": "CRWV",
+   "label": "Varning",
+   "why": "CoreWeave stod på 47,16 dollar, 43 % under 82,13 vid inläggningen, mer än en 4,6x-produkt tål räknat enkelt; kontrollera status hos emittenten. Aktien har störst ränteberoende i portföljen (3,8 % per kvarts procentenhet) och 10-årsräntan steg till 4,97 % i torsdags."
   }
  ],
  "recap": {
-  "headline": "Halvledarna drog upp Wall Street 1,2 % inför Microns rapport, medan oljan steg 3,6 % och räntorna fortsatte upp inför en dag med räntebesked från ECB och Bank of England.",
+  "headline": "AI-rallyt tog tillbaka Wall Street med S&P 500 +3,2 % och Nvidia +9,3 %, men Micron föll efter rapporten och oljan steg 4 % samtidigt som Japan höjde räntan till högsta sedan 1995.",
   "top3": [
    {
-    "t": "Chipstudsen: Micron–Apple-avtal och AMD +9 %",
+    "t": "AI-rally: Nvidia +9 % och S&P 500 +3,2 %",
     "impact": "bullish",
     "strength": "stor",
-    "what": "S&P 500 steg 1,17 % och Nasdaq 1,48 % efter att Apple och Micron presenterat ett avtal på 8,5 miljarder dollar om minnestillverkning i USA; Micron +7,9 %, AMD +9,3 %, Nvidia +3,4 % och Sandisk +11,9 %. Terminerna steg i morse med omkring 1,5 % för S&P 500 och 2,6 % för Nasdaq 100 inför Microns rapport efter stängning i kväll.",
-    "why": "Halvledarna är den största vinstmotorn i indexet och har fallit kraftigt sedan november, så tecken på att AI-efterfrågan och minnespriserna håller lyfter hela marknaden. Microns bruttomarginal mot golvet 86,25 % blir nästa test för om prisuppgången håller.",
-    "who": "Minne, halvledare och AI-hårdvara vinner; leverantörer som Credo och Jabil följde med. Det minskar trycket på AI-tunga hävstångsprodukter som CoreWeave och Oracle.",
+    "what": "S&P 500 steg 3,2 % till 7 196,60, årets näst bästa dag, Nasdaq 4,1 % och Dow 2,2 %, med Nvidia +9,3 % efter uppgifter om att Anthropic förhandlar om att köpa Nvidia-hårdvara för omkring 17 miljarder dollar. Alla elva sektorer steg och VIX föll 14 % till 20,4.",
+    "why": "Uppgiften dämpade oron för att finansieringen av AI-utbyggnaden höll på att torka ut, och Lutnick-förhöret om chipsmuggling till Kina sågs som att det minskade trycket på Nvidia. Nvidia hade stått på lägsta nivån sedan maj 2025, så en stor del av rörelsen var täckning av en mycket pessimistisk positionering.",
+    "who": "Halvledare och AI-infrastruktur som Nvidia, Credo, Broadcom och molnbolag vann mest; Dons långa hävstång i Amazon, Oracle och CoreWeave gynnas av ett lugnare AI-tema.",
     "tickers": [
-     "MU",
-     "AMD",
      "NVDA",
-     "AAPL",
-     "SNDK",
-     "AVGO",
      "CRDO",
-     "JBL",
-     "CRWV",
-     "ORCL"
+     "AVGO",
+     "AMZN",
+     "ORCL",
+     "CRWV"
     ],
-    "watch": "Microns rapport i kväll och bruttomarginalen mot guidningen 86,25 %.",
+    "watch": "Om rallyt håller trots Microns fall efter stängning är det första tecknet på att bottnen i AI-handeln är satt.",
     "sources": [
      {
-      "t": "Eurasia Business News: Stock market at close Dec 16",
-      "u": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+      "t": "AP via Yahoo Finance: How major US stock indexes fared 12/17/2026",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"
      },
      {
-      "t": "Goodreturns: Nasdaq futures, Micron och Accenture på torsdag",
-      "u": "https://www.goodreturns.in/news/us-stock-market-nasdaq-futures-jump-3-s-p-500-up-1-5-can-dow-jones-recover-2026-losses-wall-street-1554639.html"
-     },
-     {
-      "t": "Vista Global: Stocks rebound as chips roar back",
-      "u": "https://vistapglobal.com/stocks-rebound-as-chips-roar-back-sp-500-gains-1-17-on-december-16-2026-aapl-4ag-amd-amzn-ant-dis-eprx-googl-hl-jbl-modd-mu-nvda-panw-pltr-ser-spcx-tsla/"
-     },
-     {
-      "t": "Motley Fool: Micron reports Dec 17",
-      "u": "https://fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch"
+      "t": "Yahoo Finance live: Nasdaq soars 4%, Nvidia leads tech rally",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
      }
     ]
    },
    {
-    "t": "Oljan +3,6 % på lagerminskning och tankerattacker",
+    "t": "Micron: rekordkvartal men aktien −6 % efter stängning",
     "impact": "blandad",
     "strength": "stor",
-    "what": "Brent steg 3,01 dollar till 86,18 och WTI 2,97 % till 78,34 dollar, största dagsuppgången sedan 5 november. Amerikanska råoljelager minskade 2,1 miljoner fat mot väntad ökning på 860 000, och drönare träffade tankfartyg nära Basra.",
-    "why": "Dyrare olja håller uppe inflationsförväntningarna och gör det svårare för Fed att sluta höja, samtidigt som den ger energibolagen stöd efter en svag månad. IEA räknar dock fortfarande med ett överskott på 2,5 miljoner fat per dag 2027, vilket begränsar uppgången.",
-    "who": "Oljebolag som Exxon och Chevron gynnas medan flyg och transport förlorar; korta oljeprodukter som Dons två BNO-shortar tappar kraftigt.",
+    "what": "Micron redovisade intäkter på 63,6 miljarder dollar, upp 366 %, och justerad vinst per aktie på 39,93 dollar mot väntade 38,44, med bruttomarginal 87 %. Guidningen för nästa kvartal på 68 miljarder dollar och 43,50 dollar per aktie låg bara strax över förväntan, och aktien föll omkring 6,2 % till 806,80 dollar efter stängning.",
+    "why": "Micron är måttstock på efterfrågan på AI-minne, och marknaden reagerar på att tillväxten väntas avta från 17 % till omkring 7 % per kvartal och att prisökningarna på DRAM och NAND minskar. Det visar att förväntningarna i AI-kedjan är så höga att även starka siffror kan säljas.",
+    "who": "Minnes- och halvledarbolag som Micron, Western Digital och Sandisk riskerar en svagare öppning; kunder som köper minne gynnas om prisökningarna planar ut.",
+    "tickers": [
+     "MU",
+     "WDC",
+     "NVDA",
+     "AMD"
+    ],
+    "watch": "Om Microns fall smittar av sig på resten av halvledarna i dag efter torsdagens rally.",
+    "sources": [
+     {
+      "t": "TradingKey: Micron slides post-earnings",
+      "u": "https://www.tradingkey.com/analysis/stocks/us-stocks/262353664-micron-slides-post-earnings-investors-weigh-memory-cycle-risks-tradingkey"
+     }
+    ]
+   },
+   {
+    "t": "Oljan +4 % på oro för sjöfarten",
+    "impact": "bearish",
+    "strength": "medel",
+    "what": "Brent steg 4,0 % till 89,66 dollar och WTI 4,1 % till 81,51 dollar i torsdags, efter +3,6 % dagen innan, på oro för att störningar i sjöfarten försenar leveranserna. I onsdags rapporterades fyra brinnande tankfartyg i Hormuzsundet och drönarattacker nära Basra.",
+    "why": "Dyrare olja håller uppe inflationsförväntningarna i en tid när Fed, ECB och Bank of Japan redan höjer, vilket pressar räntekänsliga aktier. Samtidigt räknar IEA med överskott 2027, så uppgången bygger på risk snarare än efterfrågan.",
+    "who": "Oljebolag som Exxon, Chevron och ConocoPhillips gynnas, medan flyg, transport och konsumentbolag förlorar; Dons korta oljeprodukter tar stor skada.",
     "tickers": [
      "XOM",
      "CVX",
      "COP",
-     "BNO",
-     "DAL"
+     "BNO"
     ],
-    "watch": "Nya attacker i Gulfen och Hormuzsundet och nästa veckas lagerdata.",
+    "watch": "Nya attacker mot tankfartyg i Gulfen och om Brent passerar 90 dollar.",
     "sources": [
      {
-      "t": "Reuters via Euronext: Oil prices rise more than 2%",
-      "u": "https://live.euronext.com/en/financial-news/oil-prices-rise-more-2-us-crude-stock-draw-middle-east-tanker-attacks"
+      "t": "House of Saud: Brent holds near $90 after 4% rally",
+      "u": "https://houseofsaud.com/brent-near-90-after-four-percent-oil-rally-december-2026"
      },
      {
-      "t": "FX Leaders: Brent och WTI efter tankerattacker",
-      "u": "https://www.fxleaders.com/news/2026/12/16/selling-brent-and-wti-crude-oil-price-jump-after-tanker-attacks-and-inventory-draw/"
-     },
-     {
-      "t": "Eurasia Business News: Stock market at close Dec 16",
-      "u": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
-     }
-    ]
-   },
-   {
-    "t": "Global räntehöjningsvåg: Fed, ECB, BoE och BoJ",
-    "impact": "bearish",
-    "strength": "stor",
-    "what": "Marknaden prisar omkring 80 % chans för en ny Fed-höjning 27 januari, ECB väntas höja till 2,75 % i dag, Bank of England beskrivs som jämnt delad om en höjning till 4,25 % och Bank of Japan väntas höja till 1,50 % på fredag. Riksbanken lämnade räntan på 2,00 % och bedömer en höjning i början av 2027 som något mindre sannolik.",
-    "why": "Högre räntor sänker nuvärdet av framtida vinster och pressar värderingen på tillväxtbolag, samtidigt som de ökar risken för kreditförluster. Dollarindex nådde högsta nivån på 21 månader i tisdags, vilket stramar åt globalt.",
-    "who": "Banker är i björnmarknad och räntekänsliga tillväxtaktier förlorar; för svenska investerare stärker den starka dollarn värdet på amerikanska innehav i kronor.",
-    "tickers": [
-     "JPM",
-     "BAC",
-     "GS",
-     "C",
-     "COF",
-     "SOFI",
-     "SEB-A.ST",
-     "SWED-A.ST",
-     "SHB-A.ST"
-    ],
-    "watch": "ECB:s och Bank of Englands besked i dag och kärn-PCE 23 december.",
-    "sources": [
-     {
-      "t": "Reuters via Investing.com: brokerages expect Fed hikes in 2027",
-      "u": "https://investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5089590"
-     },
-     {
-      "t": "FXStreet: DXY gains as hot core inflation reinforces hike bets",
-      "u": "https://www.fxstreet.com/news/united-states-dollar-index-gains-as-hot-core-inflation-reinforces-fed-rate-hike-bets-202612160225"
-     },
-     {
-      "t": "Morningstar: ECB Rate Decision, what to expect Dec 17",
-      "u": "https://global.morningstar.com/en-eu/economy/ecb-rate-decision-what-expect-dec-17"
-     },
-     {
-      "t": "Babypips: BoE, ECB, BoJ decide",
-      "u": "https://www.babypips.com/news/headline-boe-ecb-boj-decide-three-hikes-fed-edge-2026-12-14"
-     },
-     {
-      "t": "Yahoo/dpa: Riksbank holds key rate at 2%",
-      "u": "https://finance.yahoo.com/economy/policy/articles/riksbank-holds-key-interest-rate-100321231.html"
-     },
-     {
-      "t": "The Local: Riksbank leaves rate unchanged",
-      "u": "https://www.thelocal.se/20261216/swedens-riksbank-leaves-interest-rate-unchanged-at-2-percent"
-     },
-     {
-      "t": "FinanceFeeds: Bank stocks enter a bear market",
-      "u": "https://financefeeds.com/bank-stocks-bear-market-goldman-bofa-capital-one/"
+      "t": "Business Recorder/Reuters: Oil settles 3pc higher on ME tanker attacks",
+      "u": "https://www.brecorder.com/news/40454008/oil-settles-3pc-higher-on-me-tanker-attacks"
      }
     ]
    }
   ],
   "events": [
    {
-    "date": "2026-12-16",
-    "name": "Riksbankens räntebesked",
-    "what": "Styrräntan lämnades oförändrad på 2,00 % som väntat. Riksbanken räknar med en höjning någon gång under 2027 men bedömer sannolikheten för en höjning i början av året som något lägre än tidigare.",
-    "why": "En mjukare räntebana är positiv för svenska fastighets- och tillväxtbolag men kan försvaga kronan mot dollarn.",
+    "date": "2026-12-17",
+    "name": "ECB höjde till 2,75 %",
+    "what": "ECB höjde inlåningsräntan 0,25 procentenheter till 2,75 %, tredje höjningen i år, och höjde inflationsprognosen för 2027 till 3,1 % från 2,5 %.",
+    "why": "Bekräftar att den globala åtstramningen fortsätter, vilket håller uppe räntorna även i Europa.",
+    "impact": "bearish"
+   },
+   {
+    "date": "2026-12-17",
+    "name": "Bank of England lämnade räntan på 4,00 %",
+    "what": "Bank of England lämnade räntan oförändrad på 4,00 %, mot att marknaden prisat en höjning till 4,25 %.",
+    "why": "Ett mjukare besked än väntat; FTSE 100 steg 0,6 %.",
     "impact": "bullish"
    },
    {
-    "date": "2026-12-16",
-    "name": "USA: detaljhandeln november",
-    "what": "Detaljhandeln var oförändrad, 0,0 % mot väntat 0,0 %, efter +0,3 % i oktober; fallande bensinpriser dolde en solid konsumtion i övrigt.",
-    "why": "Konsumenten håller emot men utan fart, vilket varken tvingar fram fler höjningar eller lindrar oron.",
+    "date": "2026-12-17",
+    "name": "USA: nyanmälda arbetslösa",
+    "what": "Nyanmälda arbetslösa sjönk oväntat med 14 000 till 181 000 i veckan till 12 december mot väntade 195 000, medan fortsatt arbetslösa steg 30 000 till 1,65 miljoner.",
+    "why": "En stark arbetsmarknad ger Fed utrymme att fortsätta höja, men pekar samtidigt bort från recession.",
     "impact": "blandad"
    },
    {
-    "date": "2026-12-16",
-    "name": "USA: oljelager (EIA)",
-    "what": "Råoljelagren minskade 2,1 miljoner fat till 422,5 miljoner mot väntad ökning på 860 000 fat, första minskningen på sex veckor.",
-    "why": "Stramare lager lyfte oljan över 3 % och höjer inflationsrisken.",
-    "impact": "blandad"
-   },
-   {
-    "date": "2026-12-16",
-    "name": "Euroområdet: flash-PMI december",
-    "what": "Det sammansatta inköpschefsindexet låg på 51,3.",
-    "why": "Fortsatt måttlig tillväxt i Europa ger ECB utrymme att höja räntan i dag.",
+    "date": "2026-12-18",
+    "name": "Bank of Japan höjde till 1,5 %",
+    "what": "Bank of Japan höjde styrräntan till omkring 1,5 % från 1,25 %, högsta sedan 1995, med röstsiffrorna 7–2 och sa att den kommer att fortsätta höja. Nikkei steg ändå omkring 1 % under förmiddagen.",
+    "why": "Högre japanska räntor kan dra upp globala obligationsräntor och minska det japanska kapitalflödet till utländska tillgångar.",
     "impact": "blandad"
    }
   ],
   "smart": {
-   "text": "De senaste 13F-filerna (tredje kvartalet) visar inte någon samlad flykt från teknik men tydliga omfördelningar: David Tepper ökade i Micron, Nvidia och Lam Research och köpte Oracle, Bill Ackman ökade i Netflix och sålde en tredjedel av Microsoft, och Stanley Druckenmiller sålde nästan allt i TSMC, gick ur AMD och köpte guldbolag. Enligt LSEG Lipper lämnade 20,9 miljarder dollar amerikanska aktiefonder veckan till 9 december medan penningmarknadsfonder fick 33,6 miljarder, men Goldman Sachs data för samma vecka visar inflöden, så bilden är oklar.",
+   "text": "Nya insideranmälningar visar köp i mindre bolag, bland annat Atlassians vd för 1,7 miljoner dollar och en storägare i Noble Corp för 35,9 miljoner dollar, medan grundare säljer i stora vinnare: Brian Chesky för 45,4 miljoner dollar i Airbnb och Andreas Bechtolsheim för 57,4 miljoner i Arista. Viking Global har tagit en andel på 6 % i On Holding. Goldman Sachs rapporterade i slutet av november att hedgefonderna minskat aktieexponeringen fem veckor i rad och att positioneringen var nära historiska bottnar, vilket kan förklara kraften i torsdagens täckningsrally. Enligt LSEG Lipper lämnade 20,9 miljarder dollar amerikanska aktiefonder veckan till 9 december.",
    "items": [
     {
-     "who": "David Tepper (Appaloosa)",
-     "what": "Ökade Micron 28 %, Nvidia 31 % och Lam Research 63 %, nya positioner i Oracle och Applied Materials; minskade Amazon och Alphabet (Q3).",
+     "who": "Viking Global Investors",
+     "what": "Anmälde en andel på 6 % i On Holding (13G, 18 december).",
      "tickers": [
-      "MU",
-      "NVDA",
-      "LRCX",
-      "ORCL",
-      "AMAT",
-      "AMZN",
-      "GOOGL"
+      "ONON"
      ],
      "sources": [
       {
-       "t": "MarketScreener: what the big investors bought and sold (Q3 13F)",
-       "u": "https://www.marketscreener.com/news/berkshire-ackman-druckenmillera-what-the-big-investors-bought-and-sold-ce785eddd98efe22"
+       "t": "AlphaYou: trades filed Dec 18, 2026",
+       "u": "https://alphayou.net/moves/2026-12-18"
       }
      ]
     },
     {
-     "who": "Bill Ackman (Pershing Square)",
-     "what": "Ny position i Intercontinental Exchange, ökade Netflix nästan 18 % och minskade Microsoft 34,5 % (Q3).",
+     "who": "Insiders i Airbnb och Arista",
+     "what": "Vd Brian Chesky sålde Airbnb-aktier för 45,4 miljoner dollar och storägaren Andreas Bechtolsheim sålde Arista för 57,4 miljoner dollar.",
      "tickers": [
-      "ICE",
+      "ABNB",
+      "ANET"
+     ],
+     "sources": [
+      {
+       "t": "AlphaYou: trades filed Dec 17, 2026",
+       "u": "https://alphayou.net/moves/2026-12-17"
+      },
+      {
+       "t": "AlphaYou: trades filed Dec 18, 2026",
+       "u": "https://alphayou.net/moves/2026-12-18"
+      }
+     ]
+    },
+    {
+     "who": "Insiderköp veckan 5–12 december",
+     "what": "APMH Invest köpte Noble Corp för 35,9 miljoner dollar, Coliseum Capital köpte Universal Technical Institute för 32,5 miljoner och tre chefer i Cleveland-Cliffs köpte för 2,3 miljoner.",
+     "tickers": [],
+     "sources": [
+      {
+       "t": "Insider Flow: week of Dec 5-12, 2026",
+       "u": "https://amberallocates.substack.com/p/insider-flow-week-of-december-512"
+      }
+     ]
+    },
+    {
+     "who": "Hedgefonder (Goldman Sachs prime brokerage)",
+     "what": "Minskade aktieexponeringen fem veckor i rad och ökade blankningen av börshandlade fonder kraftigt; positioneringen nära historiska bottnar (rapport 26 november).",
+     "tickers": [],
+     "sources": [
+      {
+       "t": "Hedgeweek: hedge funds cut equity exposure for fifth week",
+       "u": "https://hedgeweek.com/news/hedge-funds-cut-equity-exposure-for-fifth-week-as-inflows-hit-150bn"
+      }
+     ]
+    },
+    {
+     "who": "David Tepper och Bill Ackman (Q3 13F)",
+     "what": "Tepper ökade i Micron och Nvidia och köpte Oracle; Ackman ökade i Netflix och minskade Microsoft.",
+     "tickers": [
+      "MU",
+      "NVDA",
+      "ORCL",
       "NFLX",
       "MSFT"
      ],
@@ -438,113 +432,50 @@
        "u": "https://www.marketscreener.com/news/berkshire-ackman-druckenmillera-what-the-big-investors-bought-and-sold-ce785eddd98efe22"
       }
      ]
-    },
-    {
-     "who": "Stanley Druckenmiller (Duquesne)",
-     "what": "Minskade TSMC 94 %, gick ur AMD och Sandisk, ökade Seagate 180 % och köpte guldbolag som Newmont (Q3).",
-     "tickers": [
-      "TSM",
-      "AMD",
-      "SNDK",
-      "STX",
-      "NEM"
-     ],
-     "sources": [
-      {
-       "t": "MarketScreener: what the big investors bought and sold (Q3 13F)",
-       "u": "https://www.marketscreener.com/news/berkshire-ackman-druckenmillera-what-the-big-investors-bought-and-sold-ce785eddd98efe22"
-      }
-     ]
-    },
-    {
-     "who": "Berkshire Hathaway",
-     "what": "Nästan dubblade Lennar, ökade Delta 12,4 % och minskade Bank of America 5,7 % (Q3).",
-     "tickers": [
-      "LEN",
-      "DAL",
-      "BAC"
-     ],
-     "sources": [
-      {
-       "t": "MarketScreener: what the big investors bought and sold (Q3 13F)",
-       "u": "https://www.marketscreener.com/news/berkshire-ackman-druckenmillera-what-the-big-investors-bought-and-sold-ce785eddd98efe22"
-      }
-     ]
-    },
-    {
-     "who": "Fondflöden (LSEG Lipper och Goldman Sachs)",
-     "what": "LSEG: globala aktiefonder −7,3 miljarder dollar och USA −20,9 miljarder veckan till 9 december, Europa +10,4 miljarder (23:e veckan i rad), penningmarknadsfonder +33,6 miljarder. Goldman Sachs: globala aktiefonder +10 miljarder samma vecka, med störst inflöde till teknik och utflöde från finans.",
-     "tickers": [],
-     "sources": [
-      {
-       "t": "Reuters via BNN Bloomberg: global equity funds see renewed outflows",
-       "u": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/"
-      },
-      {
-       "t": "ANI/Goldman Sachs: global equity fund inflows ease",
-       "u": "https://www.newkerala.com/news/a/global-equity-fund-inflows-ease-10-billion-as-543.htm"
-      }
-     ]
     }
    ],
    "sources": [
     {
+     "t": "AlphaYou: trades filed Dec 17, 2026",
+     "u": "https://alphayou.net/moves/2026-12-17"
+    },
+    {
+     "t": "AlphaYou: trades filed Dec 18, 2026",
+     "u": "https://alphayou.net/moves/2026-12-18"
+    },
+    {
+     "t": "Insider Flow: week of Dec 5-12, 2026",
+     "u": "https://amberallocates.substack.com/p/insider-flow-week-of-december-512"
+    },
+    {
+     "t": "Hedgeweek: hedge funds cut equity exposure for fifth week",
+     "u": "https://hedgeweek.com/news/hedge-funds-cut-equity-exposure-for-fifth-week-as-inflows-hit-150bn"
+    },
+    {
+     "t": "Arche Capital: core producer prices run hot, January hike near-certain",
+     "u": "https://archecapital.substack.com/p/arche-capital-insights-core-producer"
+    },
+    {
      "t": "MarketScreener: what the big investors bought and sold (Q3 13F)",
      "u": "https://www.marketscreener.com/news/berkshire-ackman-druckenmillera-what-the-big-investors-bought-and-sold-ce785eddd98efe22"
-    },
-    {
-     "t": "Reuters via BNN Bloomberg: global equity funds see renewed outflows",
-     "u": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/"
-    },
-    {
-     "t": "ANI/Goldman Sachs: global equity fund inflows ease",
-     "u": "https://www.newkerala.com/news/a/global-equity-fund-inflows-ease-10-billion-as-543.htm"
     }
    ]
   }
  },
  "macro": {
-  "headline": "Inflationen biter sig fast runt 3–4 % och centralbankerna höjer, samtidigt som arbetsmarknaden tappar fart och rädslan på börsen är extrem.",
-  "fed": "Fed höjde 9 december enhälligt till 4,00–4,25 % och prickdiagrammet visar två höjningar till 2027, med åtta ledamöter som väntar tre. Ordföranden Warsh kallar inflationen fortfarande för hög och guvernör Musalem talar om några fler höjningar under våren. CME FedWatch prisar omkring 80 % chans för en höjning vid nästa möte 27 januari; de flesta storbanker väntar två höjningar (januari och mars) medan Morgan Stanley väntar tre.",
-  "inflation": "KPI låg på 3,7 % i november och kärn-KPI på 2,9 %, båda i linje med förväntan, medan kärn-PCE steg till 3,3 % i oktober mot väntade 3,2 %. Producentpriserna steg 5,7 % på ett år och kärn-PPI 0,4 % på en månad mot väntade 0,2 %, vilket tyder på att kostnadstrycket i ledet inte släpper.",
-  "jobs": "Arbetslösheten sjönk till 4,0 % i november men antalet jobb minskade med 6 000 mot väntade +90 000. Nyanmälda arbetslösa steg till 193 000 i veckan till 5 december, fortfarande en låg nivå; nya siffror kommer i dag.",
-  "rates": "10-årsräntan steg omkring 6 punkter till 4,90 % i går och 2-årsräntan till 4,71 %, medan dollarindex står kring 106,6 nära högsta på 21 månader och USD/SEK på 10,65 jämfört med 10,21 i slutet av november. Högre realräntor pressar värderingen på tillväxtbolag, och kreditspreaden för högriskobligationer har vidgats från 3,55 till 3,91 procentenheter på två veckor.",
-  "risks": "Microns rapport i kväll avgör om chipstudsen håller. En fortsatt oljeuppgång från attackerna i Gulfen kan driva upp inflationsförväntningarna, och en hög kärn-PCE 23 december skulle stärka bilden av fler Fed-höjningar. Fear & Greed på 22,6 (extrem rädsla) visar samtidigt att mycket oro redan är prisad.",
-  "portfolio": "Alla swingar är i dollar, så den starkare dollarn (USD/SEK +4 % sedan slutet av november) lyfter värdet i kronor. Oljeshortarna är mest känsliga: BNO rör sig omkring 8,3 % per 10 % i oljan, vilket med 5x och 10x motsvarar ungefär −42 % respektive −83 % i produkterna vid +10 % olja. Bland de långa är CoreWeave (3,6 % per kvarts procentenhet i 10-årsräntan, gånger 4,6) och Constellation (1,8 %, gånger 3,8) mest ränteberoende, medan NRG (0,4 %) och Oracle (−0,7 %) påverkas minst.",
-  "strategy": "Med 133 av 527 stora bolag i Fire Sale och ytterligare 151 i Very Cheap eller Cheap finns ovanligt många kvalitetsbolag nära 200W, men hävstång i en miljö med stigande räntor och VIX runt 24 förstärker varje rörelse. Smart-signalen kräver en veckostängning högre än veckan innan, och just nu har bara Netflix och Sea den; det talar för att marknaden ännu inte bekräftat en vändning.",
+  "headline": "Centralbankerna fortsätter höja och inflationen ligger kvar runt 3–4 %, men arbetsmarknaden håller och börsens rädsla har lättat något efter torsdagens rally.",
+  "fed": "Fed höjde 9 december enhälligt (12–0) till 4,00–4,25 %, andra höjningen i år, och medianprognosen pekar på 4,6 % i slutet av 2027, vilket motsvarar omkring två höjningar till. Inga nya Fed-tal av betydelse har rapporterats sedan dess. Capital Economics bedömer efter de heta producentpriserna att chansen för en höjning vid nästa möte 27 januari är nära 100 %, och de flesta storbanker väntar höjningar i januari och mars.",
+  "inflation": "KPI låg på 3,7 % i november och kärn-KPI på 2,9 %, båda i linje med förväntan, medan kärn-PCE steg till 3,3 % i oktober mot väntade 3,2 %. Producentpriserna steg 5,7 % på ett år och kärn-PPI 0,4 % på en månad mot väntade 0,2 %, och bankernas prognoser för novembers kärn-PCE ligger runt 3,3 %.",
+  "jobs": "Arbetslösheten sjönk till 4,0 % i november men antalet jobb minskade med 6 000. Nyanmälda arbetslösa föll oväntat till 181 000 i veckan till 12 december mot väntade 195 000, medan fortsatt arbetslösa steg till 1,65 miljoner, vilket tyder på få uppsägningar men svårare att hitta nytt jobb.",
+  "rates": "10-årsräntan steg till omkring 4,97 % i torsdags och 2-årsräntan låg på 4,71 % i onsdags, medan dollarindex står på 106,0 och USD/SEK på 10,53. Högre långräntor pressar värderingen på tillväxtbolag, och kreditspreaden för högriskobligationer har vidgats från 3,55 till 3,89 procentenheter på två veckor.",
+  "risks": "En hög kärn-PCE 23 december skulle stärka bilden av fler Fed-höjningar, och Bank of Japans höjning kan dra upp globala långräntor. Fortsatta attacker mot tankfartyg kan driva oljan över 90 dollar och inflationsförväntningarna uppåt, medan Microns reaktion visar hur sårbar AI-handeln är för minsta besvikelse.",
+  "portfolio": "Alla swingar är i dollar, så USD/SEK på 10,53 mot 10,36 för två veckor sedan lyfter värdet i kronor. Oljeshortarna är mest utsatta: BNO rör sig omkring 8,3 % per 10 % i oljan, vilket med 5x och 10x motsvarar ungefär −42 % respektive −83 % vid +10 % olja, och torsdagens +4 % i Brent slog direkt mot dem. Bland de långa är CoreWeave (3,8 % per kvarts procentenhet i 10-årsräntan, gånger 4,6) och Constellation (1,9 %, gånger 3,8) mest ränteberoende, medan NRG (0,4 %) och Oracle (−0,6 %) påverkas minst.",
+  "strategy": "Med 133 av 530 stora bolag i Fire Sale och ytterligare 155 i Very Cheap eller Cheap finns ovanligt många kvalitetsbolag nära 200W. Smart-signalen har nu slagit till i ResMed, Universal Health, Lifco och Credo, men hävstång i en miljö med stigande räntor och VIX runt 20 förstärker varje rörelse åt båda hållen.",
   "calendar": [
-   {
-    "date": "2026-12-17",
-    "name": "ECB och Bank of England",
-    "why": "ECB väntas höja till 2,75 % (99 % prisat); Bank of England är jämnt delad om en höjning till 4,25 %.",
-    "key": "",
-    "exp": null
-   },
-   {
-    "date": "2026-12-17",
-    "name": "USA: nyanmälda arbetslösa",
-    "why": "Förra veckan 193 000; en tydlig ökning stärker bilden av avmattning.",
-    "key": "claims",
-    "exp": null
-   },
-   {
-    "date": "2026-12-17",
-    "name": "Rapporter: Micron, Accenture, Nike",
-    "why": "Micron är måttstock på AI-handeln; fokus på bruttomarginal mot 86,25 %.",
-    "key": "",
-    "exp": null
-   },
-   {
-    "date": "2026-12-18",
-    "name": "Bank of Japan",
-    "why": "Väntas höja till 1,50 % från 1,25 %, högsta på 31 år, vilket kan dra upp globala räntor.",
-    "key": "",
-    "exp": null
-   },
    {
     "date": "2026-12-18",
     "name": "USA: Michigan-index, slutlig december",
-    "why": "Visar om förbättringen i preliminära siffran höll; oktober låg på 48,0.",
+    "why": "Visar om hushållens humör förbättrats; oktober låg på 48,0.",
     "key": "sent",
     "exp": null
    },
@@ -558,13 +489,13 @@
    {
     "date": "2026-12-23",
     "name": "USA: kärn-PCE november",
-    "why": "Feds viktigaste inflationsmått, 3,3 % i oktober.",
+    "why": "Feds viktigaste inflationsmått, 3,3 % i oktober; bankernas prognoser ligger kring 3,3 %.",
     "key": "pce",
-    "exp": null
+    "exp": 3.3
    },
    {
     "date": "2026-12-23",
-    "name": "USA: BNP Q3 (tredje skattning), varaktiga varor och nybyggda hus",
+    "name": "USA: BNP Q3 (tredje skattning) och varaktiga varor",
     "why": "Andra skattningen visade 4,3 % tillväxt i årstakt.",
     "key": "",
     "exp": null
@@ -572,7 +503,21 @@
    {
     "date": "2026-12-24",
     "name": "USA: nyanmälda arbetslösa, halvdag på börsen",
-    "why": "Börserna i USA och Europa stänger tidigt; 25 december är stängt.",
+    "why": "Förra veckan 181 000; börserna i USA och Europa stänger tidigt och 25 december är stängt.",
+    "key": "claims",
+    "exp": null
+   },
+   {
+    "date": "2026-12-30",
+    "name": "Fed-protokollet från decembermötet",
+    "why": "Visar hur många ledamöter som vill höja i januari.",
+    "key": "",
+    "exp": null
+   },
+   {
+    "date": "2026-12-31",
+    "name": "USA: nyanmälda arbetslösa",
+    "why": "Årets sista veckosiffra; 1 januari är börserna stängda.",
     "key": "claims",
     "exp": null
    }
@@ -583,44 +528,48 @@
     "u": "https://handahama0-netizen.github.io/full-throttle/"
    },
    {
+    "t": "AP via Yahoo Finance: How major US stock indexes fared 12/17/2026",
+    "u": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"
+   },
+   {
+    "t": "Arche Capital: core producer prices run hot, January hike near-certain",
+    "u": "https://archecapital.substack.com/p/arche-capital-insights-core-producer"
+   },
+   {
+    "t": "Polymarket: Core PCE YoY November 2026",
+    "u": "https://polymarket.com/event/core-pce-yoy-november-2026"
+   },
+   {
+    "t": "MLQ: Bank of Japan raises rates to 1.5% in 7-2 vote",
+    "u": "https://mlq.ai/news/bank-of-japan-raises-rates-to-15-in-7-2-vote-and-signals-more-hikes/"
+   },
+   {
+    "t": "CapitalStreetFX: Daily index report 17 Dec 2026",
+    "u": "https://www.capitalstreetfx.com/market-analysis/daily-index-report-17-dec-2026/"
+   },
+   {
+    "t": "Yahoo Finance live: Nasdaq soars 4%, Nvidia leads tech rally",
+    "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+   },
+   {
     "t": "Reuters via Investing.com: brokerages expect Fed hikes in 2027",
     "u": "https://investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5089590"
-   },
-   {
-    "t": "FXStreet: DXY gains as hot core inflation reinforces hike bets",
-    "u": "https://www.fxstreet.com/news/united-states-dollar-index-gains-as-hot-core-inflation-reinforces-fed-rate-hike-bets-202612160225"
-   },
-   {
-    "t": "Weekly Economic Calendar Dec 14-18",
-    "u": "https://letterstoayounginvestor.substack.com/p/weekly-economic-calendar-december-24a"
    },
    {
     "t": "LiteFinance: kalender 21-27 dec",
     "u": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-21122026-27122026/"
    },
    {
-    "t": "Morningstar: ECB Rate Decision, what to expect Dec 17",
-    "u": "https://global.morningstar.com/en-eu/economy/ecb-rate-decision-what-expect-dec-17"
+    "t": "House of Saud: Brent holds near $90 after 4% rally",
+    "u": "https://houseofsaud.com/brent-near-90-after-four-percent-oil-rally-december-2026"
    },
    {
-    "t": "Babypips: BoE, ECB, BoJ decide",
-    "u": "https://www.babypips.com/news/headline-boe-ecb-boj-decide-three-hikes-fed-edge-2026-12-14"
+    "t": "ad-hoc-news: OMXS30 closes 1.07% higher at 3,245.44",
+    "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/omxs30-closes-1-07-prozent-higher-at-3-245-44-on-thursday/70683486"
    },
    {
-    "t": "Yahoo/dpa: Riksbank holds key rate at 2%",
-    "u": "https://finance.yahoo.com/economy/policy/articles/riksbank-holds-key-interest-rate-100321231.html"
-   },
-   {
-    "t": "The Local: Riksbank leaves rate unchanged",
-    "u": "https://www.thelocal.se/20261216/swedens-riksbank-leaves-interest-rate-unchanged-at-2-percent"
-   },
-   {
-    "t": "Eurasia Business News: Stock market at close Dec 16",
-    "u": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
-   },
-   {
-    "t": "Reuters via Euronext: Oil prices rise more than 2%",
-    "u": "https://live.euronext.com/en/financial-news/oil-prices-rise-more-2-us-crude-stock-draw-middle-east-tanker-attacks"
+    "t": "FX Leaders: NKE slips as Nike misses Q2",
+    "u": "https://www.fxleaders.com/news/2026/12/17/nke-stock-slips-as-nike-misses-q2-earnings-but-keeps-fy2027-outlook/"
    }
   ]
  }
