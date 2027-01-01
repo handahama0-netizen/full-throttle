@@ -1,554 +1,576 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "time": "08:40",
- "market": "Wall Street föll för tredje dagen i rad i går: S&P 500 −0,84 % till 7 331,44, Nasdaq −0,83 % och Dow −0,98 %, och 86 % av S&P-bolagen stängde lägre efter att Fed-protokollet visat att nästan alla ledamöter ser fler höjningar. 10-årsräntan låg kvar kring 5,07 % och dollarindex nådde 107, högsta på 22 månader, medan Brent föll 2,6 % till 87,03 dollar. Stockholmsbörsen är stängd i dag och på nyårsdagen; första handelsdag 2027 är måndag 4 januari, då protokollet får genomslag här.",
+ "market": "Wall Street avslutade 2026 med en fjärde raka förlustdag: S&P 500 föll 0,90 % till 7 265,61 på nyårsafton, Nasdaq −0,96 % och Dow −0,88 %, men året slutade ändå +6,14 % för S&P 500. Oljan rusade drygt 7 % på uppgifter om att Trump väger nya attacker mot Iran och räntorna steg; sidans data visar 10-årsräntan på 5,06 % den 30 december och CEO Economy rapporterar 5,21 % efter nyårsaftonens handel, med dollarindex på 107,4 och VIX 17,7. Börserna är stängda i dag och Stockholm, där OMXS30 steg 17,26 % under 2026, öppnar måndag 4 januari.",
  "picks": [
-  {
-   "ticker": "NFLX",
-   "label": "Köpläge",
-   "title": "⚡ Smart: Netflix i Fire Sale med låg PEG",
-   "why": "Netflix har Smart-signal och ligger 17,4 % under 200W (62,28 mot 75,36 dollar), alltså i Fire Sale, med ROE 53 % och PEG 0,71. Fallet senaste månaden är litet och mest bolagsspecifikt (−4,1 %, z −0,4) och vinstprognosen för nästa år är i stort sett oförändrad (−0,2 % på 30 dagar). Rapport 21 januari.",
-   "levels": "Very Cheap under 82,90 $ · Cheap under 90,40 $ · 200W 75,36 $",
-   "risk": "Stifel inledde med Hold och riktkurs 65 dollar och tillväxten har bromsat, så rapporten 21 januari kan ge stora rörelser.",
-   "sources": [
-    {
-     "t": "Sidans data (universe.json, 31 dec)",
-     "u": "https://handahama0-netizen.github.io/full-throttle/"
-    },
-    {
-     "t": "Yahoo Finance: Netflix could chase a risky acquisition as growth slows",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-could-chase-risky-001018106.html"
-    }
-   ]
-  },
-  {
-   "ticker": "AZN.ST",
-   "label": "Köpläge",
-   "title": "⚡ Smart: AstraZeneca på gränsen till Cheap",
-   "why": "AstraZeneca har Smart-signal och ligger 19,5 % över 200W (1 867,5 mot 1 562,2 kr), precis under gränsen för Cheap, med ROE 22,6 % och PEG 0,63. Kursen har rört sig lite senaste månaden (−0,7 %) men vinstprognosen har sänkts 1,0 % på 30 dagar. Rapport 9 februari.",
-   "levels": "Very Cheap under 1 718 kr · Cheap under 1 875 kr · 200W 1 562 kr",
-   "risk": "Kursen ligger precis vid Cheap-gränsen, så en liten uppgång lyfter den ur köpzonen, och prognoserna har sänkts något.",
-   "sources": [
-    {
-     "t": "Sidans data (universe.json, 31 dec)",
-     "u": "https://handahama0-netizen.github.io/full-throttle/"
-    }
-   ]
-  },
   {
    "ticker": "CRM",
    "label": "Köpläge",
-   "title": "Salesforce: ser ut som överreaktion",
-   "why": "Salesforce föll 20,8 % senaste månaden, varav 23,1 % bolagsspecifikt (z −1,64), samtidigt som vinstprognosen höjdes 0,4 % på 30 dagar och 25 analytiker höjt mot 14 som sänkt. Aktien ligger 35,9 % under 200W (152,95 mot 238,47 dollar) med ROE 19 %, PEG 0,32 och framåt-P/E 9,5.",
-   "levels": "Very Cheap under 262 $ · Cheap under 286 $ · 200W 238,47 $",
-   "risk": "Marknaden straffar äldre mjukvarubolag som befaras förlora på AI, och flera mäklare sänkte riktkurserna kraftigt 3 december.",
+   "title": "Salesforce i Fire Sale efter överdrivet decemberfall",
+   "why": "Salesforce ligger 36 % under 200W (152,53 mot 238,46 dollar), alltså Fire Sale, och klarar alla Lower Risk-krav med ROE 19 % och PEG 0,31. Senaste månaden föll aktien 21,4 %, nästan helt bolagsspecifikt (−20,9 %, z −1,49), samtidigt som vinstprognosen för nästa år höjts 0,4 % på 30 dagar, vilket liknar en överreaktion. Framåt-P/E är 9,5 och rapport kommer 24 februari.",
+   "levels": "Very Cheap under 262 $ · Cheap under 286 $ · 200W 238 $",
+   "risk": "Marknaden straffar de gamla SaaS-bolagen när AI sorterar vinnare och förlorare, och Simply Wall St skriver att analytiker ifrågasätter tillväxten för räkenskapsåret 2028.",
    "sources": [
     {
-     "t": "Sidans data (universe.json, 31 dec)",
+     "t": "Sidans data (universe.json och macro.json, 1 jan)",
      "u": "https://handahama0-netizen.github.io/full-throttle/"
     },
     {
-     "t": "Unusual Whales: SPY faller 0,9 %, cybersäkerhet stiger",
-     "u": "https://unusualwhales.com/news/stock-market-close-fed-minutes-cybersecurity-rally-2026-12-30"
+     "t": "Simply Wall St: Salesforce får sänkt värdering",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-stock-gets-fair-171043551.html"
     },
     {
-     "t": "Yahoo Finance: SaaSpocalypse 2.0 lämnar Salesforce och ServiceNow efter",
-     "u": "https://finance.yahoo.com/markets/article/crowdstrike-and-datadog-surge-as-saaspocalypse-20-leaves-salesforce-and-servicenow-in-the-dust-chart-of-the-day-160133356.html"
+     "t": "TIKR: Agentforce, så varför faller Salesforce?",
+     "u": "https://www.tikr.com/blog/agentforce-now-closes-nearly-half-of-southwests-20000-plus-daily-chats-says-marc-benioff-so-why-is-salesforce-stock-sliding?ref=yahoofinance&tlnk=yf-261229-m6vvg2hr"
+    }
+   ]
+  },
+  {
+   "ticker": "INTU",
+   "label": "Köpläge",
+   "title": "Intuit 48 % under 200W med stabila prognoser",
+   "why": "Intuit ligger 48 % under 200W (274,99 mot 529,39 dollar) och klarar alla Lower Risk-krav med ROE 25,6 % och PEG 0,85. Senaste månaden var aktien i stort sett oförändrad (+0,5 %) och vinstprognosen har höjts 0,2 % på 30 dagar; framåt-P/E är 10,6. Zacks skriver att återköpen höjs till 1,5 miljarder dollar med pengar från försäljningen av Mailchimp.",
+   "levels": "Very Cheap under 582 $ · Cheap under 635 $ · 200W 529 $",
+   "risk": "Simply Wall St pekar på press från AI mot traditionell mjukvara och svagare efterfrågan i Credit Karma, så låg värdering kan bestå länge.",
+   "sources": [
+    {
+     "t": "Sidans data (universe.json och macro.json, 1 jan)",
+     "u": "https://handahama0-netizen.github.io/full-throttle/"
+    },
+    {
+     "t": "Zacks: Intuit höjer återköpen till 1,5 miljarder dollar",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/intuit-boosts-buybacks-1-5b-133600529.html"
+    },
+    {
+     "t": "Simply Wall St: AI-press på Intuit",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/ai-spending-pressure-require-action-180729119.html"
     }
    ]
   },
   {
    "ticker": "NVDA",
    "label": "Köpläge",
-   "title": "Nvidia i Very Cheap inför exportlagen",
-   "why": "Nvidia ligger 7,4 % över 200W (136,67 mot 127,20 dollar), i Very Cheap, med ROE 117 %, PEG 0,16 och framåt-P/E 8,2. Aktien föll 10,3 % senaste månaden, mest bolagsspecifikt (−12,3 %, z −0,8), medan vinstprognosen bara rört sig −0,3 % på 30 dagar och 41 analytiker höjt mot 4 som sänkt. Aktien föll 2,5 % i går och är ned omkring 27 % i år.",
-   "levels": "Very Cheap under 139,90 $ · Cheap under 152,60 $ · 200W 127,20 $",
-   "risk": "Exportlagen mot Kina träder i kraft 1 januari och reglerna från handelsdepartementet är ännu okända.",
+   "title": "Nvidia i Very Cheap 6 % över 200W",
+   "why": "Nvidia ligger 6,0 % över 200W (134,85 mot 127,19 dollar), alltså Very Cheap, med ROE 117 %, PEG 0,15 och framåt-P/E 8,1. Fallet på 13,8 % senaste månaden kommer till stor del från marknaden (beta 2,5) och det bolagsspecifika är måttligt (−9,7 %, z −0,61), medan vinstprognosen bara sänkts 0,3 % på 30 dagar. Rapport 24 februari.",
+   "levels": "Very Cheap under 140 $ · Cheap under 153 $ · 200W 127 $",
+   "risk": "Den nya exportlagen låser fast gränserna för AI-chip till Kina och Kina har lovat motåtgärder, och med beta 2,5 slår ett svagt börsläge hårt.",
    "sources": [
     {
-     "t": "Sidans data (universe.json, 31 dec)",
+     "t": "Sidans data (universe.json och macro.json, 1 jan)",
      "u": "https://handahama0-netizen.github.io/full-throttle/"
     },
     {
-     "t": "Financeintime: Wall Streets tredje raka nedgång",
-     "u": "https://financeintime.com/news/2026/12/30/wall-street-was-already-falling-for-a-third-day-when-the-fed-minutes-arrived"
+     "t": "Whalesbook: exportlagen börjar gälla 1 jan, Kina hotar med sällsynta jordartsmetaller",
+     "u": "https://www.whalesbook.com/news/English/economy/US-Export-Controls-Act-Starts-Jan-1-China-Vows-Rare-Earth-Retaliation/6b347ba374eeff4856e2613f"
     },
     {
-     "t": "Eurasia Business News: Wall Street faller efter Fed-protokollet",
-     "u": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
+     "t": "Yahoo Finance: tillväxtaktierna fick stryk 2026",
+     "u": "https://finance.yahoo.com/markets/article/growth-stocks-got-punched-in-the-mouth-in-2026-dont-count-them-out-131902149.html"
     }
    ]
   },
   {
    "ticker": "CRDO",
    "label": "Bevaka",
-   "title": "Credo: kraftigt fall men höjda prognoser",
-   "why": "Credo föll 26,7 % senaste månaden, nästan helt bolagsspecifikt (−28,7 %, z −0,96), men vinstprognosen höjdes 1,7 % på 30 dagar med 12 höjningar mot 4 sänkningar. Aktien ligger i Very Cheap, 8,8 % över 200W (88,23 mot 81,09 dollar), med ROE 28,7 % och PEG 0,16.",
-   "levels": "Very Cheap under 89,20 $ · Cheap under 97,30 $ · 200W 81,09 $",
-   "risk": "Hög volatilitet och sänkta riktkurser (JP Morgan 310 till 250 dollar) gör att fallet kan fortsätta innan en vändvecka syns.",
+   "title": "Credo nära 200W med höjda prognoser",
+   "why": "Credo ligger 8,1 % över 200W (87,68 mot 81,08 dollar), alltså Very Cheap, med ROE 29 % och PEG 0,16. Aktien föll 25 % senaste månaden, varav 19 % bolagsspecifikt (z −0,64), samtidigt som vinstprognosen höjts 1,7 % på 30 dagar och framåt-P/E är 8,9. Zacks noterar −21,9 % sedan rapporten, och nästa rapport kommer 3 mars.",
+   "levels": "Very Cheap under 89 $ · Cheap under 97 $ · 200W 81 $",
+   "risk": "Börsvärdet är 16,6 miljarder dollar med beta 3,5, och 24/7 Wall St lyfter beroendet av en enda stor kund.",
    "sources": [
     {
-     "t": "Sidans data (universe.json, 31 dec)",
+     "t": "Sidans data (universe.json och macro.json, 1 jan)",
      "u": "https://handahama0-netizen.github.io/full-throttle/"
+    },
+    {
+     "t": "Zacks: Credo −21,9 % sedan rapporten",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/why-credo-technology-group-crdo-153003214.html"
+    },
+    {
+     "t": "24/7 Wall St: Credo och den stora kunden",
+     "u": "https://247wallst.com/investing/2026/12/31/prediction-this-tiny-ai-infrastructure-stock-could-be-a-big-winner/"
     }
    ]
   },
   {
-   "ticker": "TT",
+   "ticker": "LIFCO-B.ST",
    "label": "Bevaka",
-   "title": "⚡ Smart: Trane i Cheap men PEG över 1",
-   "why": "Trane har Smart-signal och ligger i Cheap, 12,8 % över 200W (389,77 mot 345,58 dollar), med ROE 36,9 %. Ett Lower Risk-krav missas eftersom PEG är 1,32, och vinstprognosen är i stort sett oförändrad (−0,1 %). Rapport 28 januari.",
-   "levels": "Very Cheap under 380 $ · Cheap under 415 $ · 200W 345,58 $",
-   "risk": "Värderingen är högre än övriga kandidater (framåt-P/E 22) och JP Morgan och Morgan Stanley har sänkt riktkurserna något.",
+   "title": "Lifco i Very Cheap inför rapporten",
+   "why": "Lifco ligger 5,8 % över 200W (312,40 mot 295,12 kr), alltså Very Cheap, och klarar alla Lower Risk-krav med ROE 19,5 % och PEG 0,98. Aktien steg 8,7 % senaste månaden, mest bolagsspecifikt (z 0,8), men vinstprognosen har sänkts 0,6 % på 30 dagar. Rapport 29 januari.",
+   "levels": "Very Cheap under 325 kr · Cheap under 354 kr · 200W 295 kr",
+   "risk": "PEG ligger precis under 1 och framåt-P/E är 39, så en svag rapport kan snabbt ta bort kravmarginalen.",
    "sources": [
     {
-     "t": "Sidans data (universe.json, 31 dec)",
+     "t": "Sidans data (universe.json och macro.json, 1 jan)",
      "u": "https://handahama0-netizen.github.io/full-throttle/"
+    },
+    {
+     "t": "Simply Wall St: Lifco kan vara 18 % undervärderad",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/lifco-om-lifco-b-stock-211223157.html"
     }
    ]
   }
  ],
  "themes": [
   {
-   "name": "Hårdvara & nätverk",
+   "name": "Försvar & flyg",
    "heat": "Hetast",
-   "now": "31 aktier: median +5,2 % senaste månaden och +0,7 % senaste veckan, 87 % ligger över 200W med median 52 % över, och vinstprognoserna höjs (median +0,58 % på 30 dagar). Cisco har stigit 40 % och Arista 28 % på en månad.",
-   "outlook": "Bedömning: momentum och prognoshöjningar talar för fortsatt styrka 1–3 månader, men medianen 52 % över 200W gör temat dyrt enligt strategin och känsligt för vinsthemtagning.",
-   "why": "Arista väntar att AI-försäljningen fördubblas till cirka 7 miljarder dollar 2027 och Cisco väntar cirka 9 miljarder från de största kunderna. Varningar om att AI försvagar krypteringen har också lyft nätverk och säkerhet.",
+   "now": "De 15 försvars- och flygbolagen har medianuppgång 12,7 % på tre månader och 3,7 % senaste månaden, och 79 % ligger över 200W med medianavstånd 28 %. Vinstprognoserna är i stort sett oförändrade (median +0,04 % på 30 dagar) och framåt-P/E är 22,4.",
+   "outlook": "Bedömning: starkt stöd 1–3 månader så länge budgetfrågan och geopolitiken ger medvind, men med median 28 % över 200W är det få köplägen och rapporterna i slutet av januari blir ett test.",
+   "why": "Regeringens förslag för budgetåret 2027 är omkring 1 500 miljarder dollar till försvaret enligt Zacks, och Lockheed Martin har stigit 22 % på sex månader med rekordorderstock på 292 miljarder dollar. Oron kring Iran håller intresset uppe; finansieringen löper dock bara via en tillfällig budget till 19 mars.",
    "sources": [
     {
-     "t": "Trefis: Cisco steg 42 % på en månad",
-     "u": "https://www.trefis.com/stock/csco/articles/638765/cisco-stock-rose-42-in-a-month-is-nvidia-stock-at-142-the-better-buy/2026-12-28"
-    },
-    {
-     "t": "24/7 Wall St.: Arista bästa vecka sedan 2023",
-     "u": "https://247wallst.com/investing/2026/12/21/arista-networks-stock-just-had-its-best-week-since-2023-time-to-take-profits/"
-    },
-    {
-     "t": "Sidans data (universe.json, 31 dec)",
+     "t": "Sidans data (universe.json och macro.json, 1 jan)",
      "u": "https://handahama0-netizen.github.io/full-throttle/"
+    },
+    {
+     "t": "Zacks: tre försvarsaktier för 2027",
+     "u": "https://www.zacks.com/stock/news/3049601/3-defense-stocks-for-2027-as-investors-assess-new-military-spending"
     }
    ]
   },
   {
    "name": "Telekom",
    "heat": "Het",
-   "now": "8 aktier: median +6,3 % senaste månaden och +12,4 % på tre månader, 62 % över 200W med median 28 % över, framåt-P/E 9,5. Charter har stigit 19 % och Verizon 8 % på en månad.",
-   "outlook": "Bedömning: låg värdering och stabila kassaflöden kan fortsätta locka i en marknad med fallande momentum, men höga räntor är en motvind för skuldtunga telekombolag.",
-   "why": "Rotationen mot billigare och mer defensiva bolag syns i datan när AI-relaterade sektorer tappar. Vinstprognoserna är i stort sett oförändrade (median −0,1 %), så uppgången drivs av värdering snarare än prognoser.",
+   "now": "De 8 telekombolagen har stigit 6,2 % i median senaste månaden och 12,5 % på tre månader, och 62 % ligger över 200W med medianavstånd 28 %. Framåt-P/E är låga 9,5 men vinstprognoserna har sänkts något (median −0,13 %).",
+   "outlook": "Bedömning: fortsatt relativ styrka 1–3 månader när investerare söker stabila kassaflöden, men höga räntor gör skuldtunga telekombolag känsliga.",
+   "why": "Telekom ses som defensivt när tekniken pressas, och på Stockholmsbörsen var telekom bästa sektor sista handelsdagen 2026 (+0,32 %) enligt Placera.",
    "sources": [
     {
-     "t": "Sidans data (universe.json, 31 dec)",
+     "t": "Sidans data (universe.json och macro.json, 1 jan)",
      "u": "https://handahama0-netizen.github.io/full-throttle/"
+    },
+    {
+     "t": "Placera: börsåret slutar på plus 17 % för storbolagen",
+     "u": "https://placera.se/nyheter/borsaret-slutar-pa-plus-17-for-storbolagen-2026-12-30"
     }
    ]
   },
   {
    "name": "Mjukvara",
    "heat": "Neutral",
-   "now": "41 aktier: median +2,1 % senaste månaden, bara 54 % över 200W med median 8,5 % över, och prognoserna höjs svagt (+0,17 %). Här finns flest Lower Risk-kandidater: Intuit, Salesforce och Workday ligger alla i Fire Sale.",
-   "outlook": "Bedömning: temat är delat; säkerhetsbolagen har medvind medan äldre affärssystem pressas av AI-oron, så 1–3 månader avgörs av rapporterna i februari.",
-   "why": "Mjukvaru-ETF:n IGV var den enda sektorfonden som steg i går (+0,89 %) när cybersäkerhetsaktier steg efter att Google uppgett att en hackare stulit kod från Gemini. Samtidigt sorterar AI mjukvarubolagen i vinnare och förlorare.",
+   "now": "De 41 mjukvarubolagen har stigit 1,7 % i median senaste veckan och 1,3 % på tre månader, och bara 52 % ligger över 200W med medianavstånd 7 %. Vinstprognoserna höjs svagt (median +0,17 %) och här finns flest Lower Risk-kandidater: Intuit, Salesforce och Workday ligger alla i Fire Sale.",
+   "outlook": "Bedömning: delat tema 1–3 månader där säkerhetsbolagen drar ifrån medan de gamla SaaS-bolagen behöver visa att AI inte äter upp affären; låga värderingar ger stöd om rapporterna håller.",
+   "why": "Yahoo Finance kallar det SaaSpocalypse 2.0: AI sorterar mjukvaran i vinnare som CrowdStrike och Datadog och förlorare som Salesforce och ServiceNow. Prognoserna för de pressade bolagen har ändå inte sänkts.",
    "sources": [
     {
-     "t": "Qanvo: Stock market today, Dec 30",
-     "u": "https://qanvo.app/briefings/2026-12-30/after-close"
-    },
-    {
-     "t": "Unusual Whales: SPY faller 0,9 %, cybersäkerhet stiger",
-     "u": "https://unusualwhales.com/news/stock-market-close-fed-minutes-cybersecurity-rally-2026-12-30"
-    },
-    {
-     "t": "Sidans data (universe.json, 31 dec)",
+     "t": "Sidans data (universe.json och macro.json, 1 jan)",
      "u": "https://handahama0-netizen.github.io/full-throttle/"
+    },
+    {
+     "t": "Yahoo Finance: SaaSpocalypse 2.0",
+     "u": "https://finance.yahoo.com/markets/article/crowdstrike-and-datadog-surge-as-saaspocalypse-20-leaves-salesforce-and-servicenow-in-the-dust-chart-of-the-day-160133356.html"
     }
    ]
   },
   {
-   "name": "Banker",
+   "name": "Halvledare",
    "heat": "Sval",
-   "now": "20 aktier: median −5,5 % senaste månaden och −8,9 % på tre månader, men 95 % ligger fortfarande över 200W (median 21 % över) till framåt-P/E 9,3.",
-   "outlook": "Bedömning: fler Fed-höjningar gynnar räntenettot men ökar kreditrisken, så temat kan förbli svalt tills jobbrapporten 8 januari visar hur arbetsmarknaden håller.",
-   "why": "Prognoserna sänks svagt (median −0,07 %) och oro för en svagare arbetsmarknad efter −6 000 jobb i november väger mot höga räntor. Inga större banknyheter har hittats som förklarar rörelsen.",
+   "now": "De 18 halvledarbolagen har fallit 21,3 % i median på tre månader och 5,8 % senaste månaden, men 81 % ligger fortfarande över 200W med medianavstånd 36 %. Vinstprognoserna höjs (median +0,35 % på 30 dagar) och framåt-P/E är 14,5.",
+   "outlook": "Bedömning: fortsatt skakigt 1–3 månader med exportlagen och Kinas svar som huvudrisk, men stigande prognoser och lägre multiplar gör att fall kan ge köplägen nära 200W.",
+   "why": "PHLX-halvledarindexet föll 1,6 % på nyårsafton men steg 31,9 % under 2026 enligt CEO Economy. Stigande räntor och tvivel på AI-marginalerna har pressat värderingarna.",
    "sources": [
     {
-     "t": "Sidans data (universe.json, 31 dec)",
+     "t": "Sidans data (universe.json och macro.json, 1 jan)",
      "u": "https://handahama0-netizen.github.io/full-throttle/"
     },
     {
-     "t": "Sidans makrodata (macro.json, FRED)",
-     "u": "https://handahama0-netizen.github.io/full-throttle/"
+     "t": "CEO Economy: S&P 500 −0,90 % sista dagen 2026, +6,14 % för året",
+     "u": "https://ceoeconomy.com/article/nyse-market-close-2026-12-31"
+    },
+    {
+     "t": "Whalesbook: exportlagen börjar gälla 1 jan, Kina hotar med sällsynta jordartsmetaller",
+     "u": "https://www.whalesbook.com/news/English/economy/US-Export-Controls-Act-Starts-Jan-1-China-Vows-Rare-Earth-Retaliation/6b347ba374eeff4856e2613f"
     }
    ]
   },
   {
    "name": "Halvledarutrustning",
    "heat": "Kallast",
-   "now": "6 aktier: median −7,3 % senaste månaden och −36 % på tre månader; Lam Research −46 %, Applied Materials −43 % och Teradyne −46 % på tre månader. Prognoserna sänks (median −0,23 %).",
-   "outlook": "Bedömning: osäkerheten består tills handelsdepartementet skrivit reglerna, men flera bolag närmar sig 200W och kan bli intressanta när en vändvecka syns.",
-   "why": "Kongressen har antagit ett exportpaket (bland annat MATCH Act) som begränsar försäljning och service av chiputrustning till Kina; lagen träder i kraft 1 januari. Kina stod för 2,6 av 10,4 miljarder dollar i Applied Materials senaste kvartal.",
+   "now": "De 6 bolagen har fallit 39,4 % i median på tre månader och 12,8 % senaste månaden, men alla ligger fortfarande över 200W med medianavstånd 31 %. Vinstprognoserna har sänkts (median −0,23 %) och framåt-P/E är 17,6.",
+   "outlook": "Bedömning: fortsatt svagt 1–3 månader tills handelsdepartementet listar vilka verktyg som omfattas och Kinas motdrag blir kända; Applied Materials ligger redan i Fair 21 % över 200W.",
+   "why": "Exportlagen kräver licens, som normalt nekas, för viktiga amerikanska chipverktyg till Kina, som stod för 27 % av Applied Materials intäkter 2026. Applied Materials föll 40,6 % och Lam Research 43,4 % under kvartalet till 28 december, det sämsta för Applied sedan 2001.",
    "sources": [
     {
-     "t": "24/7 Wall St.: Applied Materials faller när kongressen skickar chip-begränsningar till Trump",
-     "u": "https://247wallst.com/investing/2026/12/22/we-need-more-info-says-jim-cramer-applied-materials-just-slid-7-as-congress-sends-china-chip-equipment-curbs-to-trump/"
-    },
-    {
-     "t": "Eurasia Business News: Wall Street faller efter Fed-protokollet",
-     "u": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
-    },
-    {
-     "t": "Sidans data (universe.json, 31 dec)",
+     "t": "Sidans data (universe.json och macro.json, 1 jan)",
      "u": "https://handahama0-netizen.github.io/full-throttle/"
+    },
+    {
+     "t": "24/7 Wall St: Applied Materials sämsta kvartal sedan 2001",
+     "u": "https://247wallst.com/investing/2026/12/29/applied-materials-is-having-its-worst-quarter-since-2001/"
+    },
+    {
+     "t": "Whalesbook: exportlagen börjar gälla 1 jan, Kina hotar med sällsynta jordartsmetaller",
+     "u": "https://www.whalesbook.com/news/English/economy/US-Export-Controls-Act-Starts-Jan-1-China-Vows-Rare-Earth-Retaliation/6b347ba374eeff4856e2613f"
     }
    ]
   }
  ],
  "swings": [
   {
+   "ticker": "BNO",
+   "label": "Varning",
+   "why": "MFS OLJA VT1312 (kort, gissad hävstång 10): Brent-ETF:n steg 6,2 % på nyårsafton till 60,59 dollar, vilket räknat enkelt kostar omkring 60 % av värdet på en dag. Mot startkursen 63,99 dollar ligger ETF:n fortfarande 5,3 % lägre, men fallet från toppen ligger långt bortom följ-med-stoppen på 15 %."
+  },
+  {
+   "ticker": "BNO",
+   "label": "Varning",
+   "why": "MFS OLJA VT1319 (kort, gissad hävstång 5): samma uppgång på 6,2 % motsvarar grovt −30 % på en dag, vilket ligger bortom följ-med-stoppen på 15 % under toppen. Mot start är ETF:n 5,3 % lägre (60,59 mot 63,99 dollar), grovt +27 % för shorten, men Iran-risken kan lyfta oljan mer."
+  },
+  {
    "ticker": "AMZN",
    "label": "Överväg vinsthemtagning",
-   "why": "Amazon har stigit 4,2 % sedan 9 oktober (271,84 mot 260,79 dollar), grovt +18 % med hävstång 4,3 ovanpå de +15 % som fanns då. Aktien ligger i Expensive, 37,9 % över 200W, där Smart-strategin säljer; rapport 4 februari."
+   "why": "Amazon har stigit 3,5 % sedan 9 oktober (270,02 mot 260,79 dollar), grovt +15 % med hävstång 4,3 ovanpå de +15 % som fanns då. Aktien ligger i Expensive, 37 % över 200W, där Smart-strategin säljer; rapport 4 februari."
   },
   {
    "ticker": "NRG",
    "label": "Behåll",
-   "why": "NRG ligger i Cheap, 10,5 % över 200W, och nära startkursen (106,74 mot 107,19 dollar) efter +11 % senaste månaden. Vinstprognosen har dock sänkts 4,2 % på 30 dagar; rapport 24 februari."
-  },
-  {
-   "ticker": "BNO",
-   "label": "Behåll",
-   "why": "MFS OLJA VT1319: Brent-ETF:n har fallit 10,8 % sedan 9 oktober (57,07 mot 63,99 dollar), grovt +54 % för shorten med hävstång 5. Brent föll 2,6 % till 87,03 dollar i går efter ett oväntat lagerbygge, men Hormuz-risken gör följ-med-stoppen 15 % under toppen viktig."
-  },
-  {
-   "ticker": "BNO",
-   "label": "Överväg vinsthemtagning",
-   "why": "MFS OLJA VT1312 har gissad hävstång 10, så samma oljefall ger grovt +108 %, men en uppgång på 10 % i Brent kan kosta över 80 % av värdet. ETF:n var som högst 72,50 dollar sedan starten, vilket visar hur snabbt vinsten kan vända."
+   "why": "NRG ligger i Very Cheap, 8,6 % över 200W, och nära startkursen (104,87 mot 107,19 dollar, grovt −10 % med hävstång 4,7 mot +20 % vid start). Vinstprognosen har dock sänkts 4,2 % på 30 dagar; rapport 24 februari."
   },
   {
    "ticker": "CEG",
    "label": "Varning",
-   "why": "Constellation Energy har fallit 9,4 % sedan 9 oktober (270,99 mot 299,04 dollar), grovt −36 % med hävstång 3,8, vilket ligger bortom stoppen på −20 % även med startläget +7 %. Aktien ligger i Fair, 20,8 % över 200W; rapport 24 februari."
+   "why": "Constellation Energy har fallit 10,6 % sedan 9 oktober (267,20 mot 299,04 dollar), grovt −40 % med hävstång 3,8, vilket ligger bortom stoppen på −20 % även med startläget +7 %. Aktien ligger i Cheap, 19 % över 200W; rapport 24 februari."
   },
   {
    "ticker": "ORCL",
    "label": "Varning",
-   "why": "Oracle har fallit 20,2 % sedan 9 oktober (113,42 mot 142,06 dollar), vilket med hävstång 4,4 räknat enkelt motsvarar omkring −89 % och långt bortom stoppen. Aktien ligger i Fire Sale 24 % under 200W men vinstprognosen sänks (−1,7 % på 30 dagar); rapport 11 mars."
+   "why": "Oracle har fallit 21,8 % sedan 9 oktober (111,04 mot 142,06 dollar), vilket med hävstång 4,4 räknat enkelt motsvarar nästan hela värdet. Aktien ligger i Fire Sale 26 % under 200W men vinstprognosen sänks (−1,7 % på 30 dagar); rapport 11 mars."
   },
   {
    "ticker": "SOFI",
    "label": "Varning",
-   "why": "SoFi har fallit 19,3 % sedan 9 oktober (12,70 mot 15,74 dollar), vilket med hävstång 5,3 räknat enkelt motsvarar hela värdet, så produkten kan ha nått sin knock-out-nivå. Aktien ligger 7,2 % under 200W och rapporterar 29 januari."
+   "why": "SoFi har fallit 19,6 % sedan 9 oktober (12,65 mot 15,74 dollar), vilket med hävstång 5,3 räknat enkelt överstiger insatsen, så produkten kan ha nått sin knock-out-nivå. Aktien ligger 7,5 % under 200W och rapporterar 29 januari."
   },
   {
    "ticker": "CRWV",
    "label": "Varning",
-   "why": "CoreWeave har fallit 34,5 % sedan 9 oktober (53,82 mot 82,13 dollar) och 4,7 % bara i går, vilket med hävstång 4,6 räknat enkelt överstiger insatsen, så produkten kan ha slagits ut. Den väntade förlusten har krympt (prognos −3,27 mot −3,60 dollar per aktie för 30 dagar sedan) men bolaget är för ungt för 200W; rapport 25 februari."
+   "why": "CoreWeave föll 4,2 % på nyårsafton och har fallit 37,2 % sedan 9 oktober (51,57 mot 82,13 dollar), vilket med hävstång 4,6 överstiger insatsen, så produkten kan ha slagits ut. Bolaget är för ungt för 200W; rapport 25 februari."
   }
  ],
  "recap": {
-  "headline": "Fed-protokollet bekräftade att nästan alla ledamöter vill höja räntan mer, och Wall Street föll för tredje dagen i rad med dollarn på 22-månadershögsta.",
+  "headline": "Oljan rusade över 7 % på nyårsafton när Trump uppgavs väga nya attacker mot Iran, och S&P 500 avslutade 2026 med en fjärde raka förlustdag.",
   "top3": [
    {
-    "t": "Fed-protokollet: nästan alla ser fler höjningar",
+    "t": "Oljan +7 % på Iran-oro",
     "impact": "bearish",
     "strength": "stor",
-    "what": "Protokollet från mötet 8–9 december visade att alla stödde höjningen till 4,00–4,25 % och att nästan alla ser ytterligare höjningar som troligen lämpliga; ett par ledamöter diskuterade 50 punkter. S&P 500 föll 0,84 % till 7 331,44 och stängde under både 50- och 200-dagarssnittet.",
-    "why": "Fler höjningar håller 10-årsräntan kvar runt 5,07 %, vilket sänker nuvärdet av framtida vinster och pressar värderingarna. CME prisar nu 85 % chans för en höjning i januari mot 63 % för en månad sedan, och dollarindex steg till 107.",
-    "who": "Förlorare är räntekänsliga och högt värderade bolag samt småbolag (Russell 2000 −1,5 %); materialbolagen föll mest. Hälsovård höll emot bäst.",
+    "what": "Brent steg 7,1 % till 90,33 dollar och WTI 5,9 % till 80,87 dollar på nyårsafton, efter uppgifter om att Trump träffat säkerhetsrådgivare för att väga nya attacker mot Iran. Trump sa själv att inget beslut är fattat; Brent steg omkring 47 % och WTI 41 % under 2026.",
+    "why": "Dyrare olja höjer inflationen när Fed redan höjer räntan, vilket pressar räntor och värderingar uppåt respektive nedåt. Rörelsen kom trots att de amerikanska råoljelagren oväntat ökade med 5 miljoner fat, så det är ren riskpremie kring Hormuz.",
+    "who": "Olje- och gasbolag vinner (Chevron +1,3 % och Exxon +1,2 % på dagen), medan flygbolag och bränsleberoende bolag förlorar. Oljeshortar tappar kraftigt.",
     "tickers": [
-     "NVDA",
-     "META",
-     "GOOGL",
-     "AAPL",
-     "CEG",
-     "AMZN"
-    ],
-    "watch": "Jobbrapporten 8 januari och KPI 13 januari avgör om Fed höjer 27 januari.",
-    "sources": [
-     {
-      "t": "Federal Reserve: Minutes of the FOMC, December 8-9, 2026",
-      "u": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
-     },
-     {
-      "t": "macro.markets: FOMC-protokollet december 2026",
-      "u": "https://macro.markets/blog/december-2026-fomc-minutes-january-vote"
-     },
-     {
-      "t": "Eurasia Business News: Wall Street faller efter Fed-protokollet",
-      "u": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
-     },
-     {
-      "t": "Financeintime: Wall Streets tredje raka nedgång",
-      "u": "https://financeintime.com/news/2026/12/30/wall-street-was-already-falling-for-a-third-day-when-the-fed-minutes-arrived"
-     },
-     {
-      "t": "Qanvo: Stock market today, Dec 30",
-      "u": "https://qanvo.app/briefings/2026-12-30/after-close"
-     }
-    ]
-   },
-   {
-    "t": "Exportlagen för chip träder i kraft 1 januari",
-    "impact": "bearish",
-    "strength": "medel",
-    "what": "Lagen som begränsar Kinas tillgång till avancerade chip och chiputrustning träder i kraft fredag 1 januari när börserna är stängda. Nvidia föll 2,5 % i går och är ned omkring 27 % i år; Applied Materials, Lam och KLA föll omkring 7 % när kongressen klubbade paketet 21 december.",
-    "why": "Kina är en stor kund för utrustningsbolagen, och servicen av befintliga maskiner kan kräva amerikanskt tillstånd. Osäkerheten om hur handelsdepartementet skriver reglerna och om Kina svarar med motåtgärder gör att investerare sänker vinstförväntningarna.",
-    "who": "Halvledarutrustning och chipbolag med stor Kinaförsäljning förlorar; amerikanska kunder som bygger datacenter påverkas mindre.",
-    "tickers": [
-     "NVDA",
-     "AMAT",
-     "LRCX",
-     "KLAC",
-     "ASML"
-    ],
-    "watch": "Handelsdepartementets regler och eventuella motåtgärder från Kina.",
-    "sources": [
-     {
-      "t": "24/7 Wall St.: Applied Materials faller när kongressen skickar chip-begränsningar till Trump",
-      "u": "https://247wallst.com/investing/2026/12/22/we-need-more-info-says-jim-cramer-applied-materials-just-slid-7-as-congress-sends-china-chip-equipment-curbs-to-trump/"
-     },
-     {
-      "t": "Eurasia Business News: Wall Street faller efter Fed-protokollet",
-      "u": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
-     },
-     {
-      "t": "Financeintime: Wall Streets tredje raka nedgång",
-      "u": "https://financeintime.com/news/2026/12/30/wall-street-was-already-falling-for-a-third-day-when-the-fed-minutes-arrived"
-     }
-    ]
-   },
-   {
-    "t": "Oljan föll 2,6 % efter oväntat lagerbygge",
-    "impact": "bullish",
-    "strength": "medel",
-    "what": "Brent föll 2,62 % till 87,03 dollar och WTI 3,26 % till 76,36 dollar efter att EIA rapporterat att råoljelagren ökat med 5 miljoner fat mot väntat minskning på 2,1 miljoner. Houthi-attacker mot saudiska energianläggningar lyfte inte priset.",
-    "why": "Lägre olja dämpar inflationen och därmed trycket på Fed att höja, vilket är positivt för börsen som helhet. Banker och IEA väntar sig överskott på olja nästa år när flödena genom Hormuz återhämtat sig.",
-    "who": "Flygbolag, transport och konsumentbolag vinner på lägre bränslepris, medan oljebolagen förlorar; Dons oljeshortar gynnas.",
-    "tickers": [
-     "BNO",
      "XOM",
      "CVX",
      "COP",
-     "DAL",
-     "UAL"
+     "EOG",
+     "APA",
+     "BNO"
     ],
-    "watch": "Attackerna kring Hormuz kan snabbt vända priset uppåt.",
+    "watch": "Om USA faktiskt anfaller Iran och om sjöfarten genom Hormuz störs ytterligare.",
     "sources": [
      {
-      "t": "Eurasia Business News: Wall Street faller efter Fed-protokollet",
-      "u": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
+      "t": "The Edge: Brent +7,1 % till 90,3 dollar",
+      "u": "https://edgeconsultancykw.com/oil-update-31-december-2026/"
      },
      {
-      "t": "Energy Connects/Bloomberg: oljan nära fyramånaderslägsta",
-      "u": "https://www.energyconnects.com/news/oil/2026/december/oil-holds-near-four-month-low-as-hormuz-flows-remain-resilient/"
+      "t": "Longbridge/Wallstreetcn: oljan rusar sista handelsdagen 2026",
+      "u": "https://longbridge.com/en/news/310210433"
+     },
+     {
+      "t": "Mansfield Energy: oljan +6 % sista dagen 2026",
+      "u": "https://mansfield.energy/2026/12/31/oil-prices-jump-6-on-the-final-day-of-2026/"
+     },
+     {
+      "t": "BOE Report/Reuters: oljeaktiernas 2026",
+      "u": "https://boereport.com/2026/12/31/crudes-wild-ride-fuels-banner-2026-for-us-oil-and-gas-stocks"
+     },
+     {
+      "t": "CEO Economy: S&P 500 −0,90 % sista dagen 2026, +6,14 % för året",
+      "u": "https://ceoeconomy.com/article/nyse-market-close-2026-12-31"
+     }
+    ]
+   },
+   {
+    "t": "Svagt årsslut efter höjningssignaler från Fed",
+    "impact": "bearish",
+    "strength": "stor",
+    "what": "S&P 500 föll 0,90 % till 7 265,61, fjärde raka förlustdagen och fjärde raka förlustmånaden, den längsta sviten sedan 2011 enligt Bay Area Brief; året slutade +6,14 %. Fed-protokollet visade att nästan alla ledamöter ser fler höjningar och att ett par är öppna för steg större än 0,25 enheter.",
+    "why": "Högre styrränta och 10-årsränta över 5 % sänker nuvärdet av framtida vinster, och det slår hårdast mot högt värderade AI-aktier och räntekänsliga sektorer. CEO Economy rapporterar att 2-årsräntan steg 15 punkter till 4,98 % på dagen.",
+    "who": "Energi klarade sig bäst medan bostäder, sällanköp och dyra AI-aktier pressades; CoreWeave föll 4,2 % och Micron 2,6 %.",
+    "tickers": [
+     "CRWV",
+     "MU",
+     "NVDA",
+     "AMZN"
+    ],
+    "watch": "Jobbrapporten 8 januari, som kan avgöra om Fed höjer 27 januari.",
+    "sources": [
+     {
+      "t": "CEO Economy: S&P 500 −0,90 % sista dagen 2026, +6,14 % för året",
+      "u": "https://ceoeconomy.com/article/nyse-market-close-2026-12-31"
+     },
+     {
+      "t": "Bay Area Brief: Wall Street stänger 2026",
+      "u": "https://thebayareabrief.com/articles/wall-street-2026-final-close-sp500-7266-dow-49521-longest-monthly-skid-2011-dec-31-2026"
+     },
+     {
+      "t": "Stockanalysis: Fed-protokollet december 2026",
+      "u": "https://stockanalysis.com/news/fed-minutes-december-2026/"
+     },
+     {
+      "t": "Longbridge/MarketWatch: Fed-protokollet, inflationen har 'stannat av'",
+      "u": "https://longbridge.com/news/310104766"
+     }
+    ]
+   },
+   {
+    "t": "Chiplagen börjar gälla, Kina förbereder svar",
+    "impact": "bearish",
+    "strength": "medel",
+    "what": "Lagen som låser fast exportgränserna för avancerade AI-chip och chiputrustning till Kina börjar gälla vid årsskiftet efter att Trump lät den passera utan underskrift. Kina har lovat motåtgärder och enligt Bloombergs källor börjar Peking med varningar; Kinas uppskjutna exportregler för sällsynta jordartsmetaller löper ut 10 januari.",
+    "why": "Lagen gör det svårare att förhandla bort gränserna och minskar försäljningen till Kina för chip- och utrustningsbolag. Ett kinesiskt svar med sällsynta jordartsmetaller kan störa leveranskedjor för både elektronik och försvar.",
+    "who": "Chiputrustning som Applied Materials och Lam Research förlorar mest, eftersom Kina stod för 27 % respektive 35 % av intäkterna; även Nvidia berörs av gränserna för AI-chip.",
+    "tickers": [
+     "AMAT",
+     "LRCX",
+     "KLAC",
+     "ASML",
+     "NVDA",
+     "INTC"
+    ],
+    "watch": "Vilka verktyg handelsdepartementet listar och vad Kina gör kring 10 januari.",
+    "sources": [
+     {
+      "t": "Whalesbook: exportlagen börjar gälla 1 jan, Kina hotar med sällsynta jordartsmetaller",
+      "u": "https://www.whalesbook.com/news/English/economy/US-Export-Controls-Act-Starts-Jan-1-China-Vows-Rare-Earth-Retaliation/6b347ba374eeff4856e2613f"
+     },
+     {
+      "t": "AI Weekly/Bloomberg: Kina planerar stegvis svar på chiplagen",
+      "u": "https://aiweekly.co/alerts/china-plans-early-warning-response-to-us-chip-law-advisers-say"
+     },
+     {
+      "t": "24/7 Wall St: Applied Materials sämsta kvartal sedan 2001",
+      "u": "https://247wallst.com/investing/2026/12/29/applied-materials-is-having-its-worst-quarter-since-2001/"
      }
     ]
    }
   ],
   "events": [
    {
-    "date": "2026-12-30",
-    "name": "Fed-protokollet (FOMC minutes)",
-    "what": "Alla stödde höjningen i december och nästan alla ser fler höjningar; ett par diskuterade 50 punkter och inflationsriskerna bedöms ligga på uppsidan. Medianprognosen pekar på 4,6 % i slutet av 2027.",
-    "why": "Bekräftar att Fed är i höjningsläge, vilket håller långräntorna höga och pressar värderingarna.",
-    "impact": "bearish"
+    "date": "2026-12-31",
+    "name": "Nyanmälda arbetslösa (USA)",
+    "what": "188 000 veckan till 26 december mot väntat 185 000 och förra 182 000.",
+    "why": "I linje med förväntan; arbetsmarknaden ser stabil ut, vilket inte ändrar bilden inför Feds höjning i januari.",
+    "impact": "blandad"
    },
    {
-    "date": "2026-12-30",
-    "name": "EIA:s oljelager (USA)",
-    "what": "Råoljelagren ökade med 5 miljoner fat till 428,3 miljoner mot väntad minskning på 2,1 miljoner.",
-    "why": "Pressade oljepriset 2–3 %, vilket dämpar inflationsoron.",
-    "impact": "bullish"
+    "date": "2026-12-31",
+    "name": "Oljelagren (EIA)",
+    "what": "Råoljelagren ökade 5 miljoner fat till 428,3 miljoner mot väntat minskning på 2,1 miljoner.",
+    "why": "Normalt pressar det priset, men Iran-risken dominerade och oljan steg ändå över 7 %.",
+    "impact": "blandad"
    }
   ],
   "smart": {
-   "text": "Fondflödena visade köpvilja före jul: globala aktiefonder fick 54,4 miljarder dollar i nettoinflöde veckan till 23 december, det största på fem veckor, varav 34,5 miljarder till USA-fonder. Samtidigt drogs 5,2 miljarder ur teknikfonder och 9,4 miljarder ur sektorfonder totalt, så pengarna gick till breda fonder snarare än teknik. På prediktionsmarknaden Polymarket ligger en höjning i januari på omkring 88 %. Några nya 13F-avslöjanden finns inte förrän i februari.",
+   "text": "Goldmans prime-data visar att hedgefonderna gick in i årsskiftet med mycket hög bruttohävstång, 314 % (96:e percentilen på fem år), men låg nettoexponering, och att de för första gången sedan början av 2023 är underviktade i AI-affären. Hedgefonderna var upp 4,2 % till och med november mot 8,4 % för S&P 500. Bland insiderköpen sticker Richard Kinders köp för 15 miljoner dollar i Kinder Morgan ut. Några nya 13F-avslöjanden kommer först i februari.",
    "items": [
     {
-     "who": "Globala aktiefonder (LSEG Lipper)",
-     "what": "Nettoinflöde 54,39 miljarder dollar veckan till 23 december, USA-fonder 34,45 miljarder, Europa 8,55 miljarder; tillväxtmarknadsfonder −1,86 miljarder.",
-     "tickers": [],
-     "sources": [
-      {
-       "t": "The Star/Reuters: globala aktiefonder största inflödet på fem veckor",
-       "u": "https://www.thestar.com.my/business/business-news/2026/12/28/global-equity-funds-draw-largest-weekly-inflow-in-five-weeks"
-      }
-     ]
-    },
-    {
-     "who": "Sektorfonder (LSEG Lipper)",
-     "what": "Utflöde 9,36 miljarder dollar, varav teknik −5,22 miljarder, hälsovård −1,52 och finans −1,44; guldfonder fick 1,7 miljarder.",
+     "who": "Hedgefonder (Goldman Prime, Freddie Parker)",
+     "what": "Bruttohävstång 314 %, nettohävstång i lägsta femtedelen senaste året, underviktade AI för första gången sedan början av 2023; köpte enskilda aktier netto för första gången på tre månader i brevets vecka.",
      "tickers": [
-      "NVDA",
-      "AMAT"
+      "NVDA"
      ],
      "sources": [
       {
-       "t": "The Star/Reuters: globala aktiefonder största inflödet på fem veckor",
-       "u": "https://www.thestar.com.my/business/business-news/2026/12/28/global-equity-funds-draw-largest-weekly-inflow-in-five-weeks"
+       "t": "Longbridge/Wallstreetcn: Goldman summerar hedgefondernas 2026",
+       "u": "https://longbridge.com/en/news/309385091"
       }
      ]
     },
     {
-     "who": "Polymarket och CME",
-     "what": "Kontraktet för en höjning i januari handlas runt 88 cent; CME-data visar 85 % chans för en höjning.",
+     "who": "Goldmans Vincent Lin",
+     "what": "Kunderna minskade exponeringen fem veckor i rad till mitten av november och blankade i bostadsbyggare; 'det bästa av avkastningen i AI-infrastruktur ligger troligen bakom oss'.",
      "tickers": [],
      "sources": [
       {
-       "t": "macro.markets: FOMC-protokollet december 2026",
-       "u": "https://macro.markets/blog/december-2026-fomc-minutes-january-vote"
-      },
+       "t": "BigGo Finance: Goldmans Vincent Lin om hedgefonderna",
+       "u": "https://finance.biggo.com/news/cbf00dcf63f7e689"
+      }
+     ]
+    },
+    {
+     "who": "Insiders",
+     "what": "Richard Kinder köpte Kinder Morgan för 15 miljoner dollar 6 november och Lip-Bu Tan köpte Intel i augusti och november.",
+     "tickers": [
+      "KMI",
+      "INTC"
+     ],
+     "sources": [
       {
-       "t": "Eurasia Business News: Wall Street faller efter Fed-protokollet",
-       "u": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
+       "t": "FourWeekMBA: chefer som köpt egna aktier 2026",
+       "u": "https://fourweekmba.com/bosses-who-bought-own-stock-2026-16-purchases-then-and-now/"
+      }
+     ]
+    },
+    {
+     "who": "Michael Burry",
+     "what": "Oroar sig för Netflix tillväxt och att bolaget kan göra ett dåligt förvärv för att växa, enligt Barchart.",
+     "tickers": [
+      "NFLX"
+     ],
+     "sources": [
+      {
+       "t": "Barchart: Michael Burry oroar sig för Netflix tillväxt",
+       "u": "https://www.barchart.com/story/news/9493638/michael-burry-is-worried-about-growth-at-netflix-but-its-fundamentals-remain-solid"
+      }
+     ]
+    },
+    {
+     "who": "Parnassus Investments",
+     "what": "Köpte AstraZeneca för omkring 345 miljoner dollar i tredje kvartalet, största köpet bland 9 köpare mot 12 säljare.",
+     "tickers": [
+      "AZN.ST"
+     ],
+     "sources": [
+      {
+       "t": "TIKR: 9 stora fonder köpte AstraZeneca, 12 sålde",
+       "u": "https://www.tikr.com/blog/9-big-funds-bought-astrazeneca-last-quarter-while-12-sold-whos-right?ref=yahoofinance&tlnk=yf-261231-vwj388cg"
       }
      ]
     }
    ],
    "sources": [
     {
-     "t": "The Star/Reuters: globala aktiefonder största inflödet på fem veckor",
-     "u": "https://www.thestar.com.my/business/business-news/2026/12/28/global-equity-funds-draw-largest-weekly-inflow-in-five-weeks"
+     "t": "Longbridge/Wallstreetcn: Goldman summerar hedgefondernas 2026",
+     "u": "https://longbridge.com/en/news/309385091"
     },
     {
-     "t": "macro.markets: FOMC-protokollet december 2026",
-     "u": "https://macro.markets/blog/december-2026-fomc-minutes-january-vote"
+     "t": "BigGo Finance: Goldmans Vincent Lin om hedgefonderna",
+     "u": "https://finance.biggo.com/news/cbf00dcf63f7e689"
+    },
+    {
+     "t": "FourWeekMBA: chefer som köpt egna aktier 2026",
+     "u": "https://fourweekmba.com/bosses-who-bought-own-stock-2026-16-purchases-then-and-now/"
     }
    ]
   }
  },
  "macro": {
-  "headline": "Fed är i höjningsläge med inflation kring 3,4–3,7 %, 10-årsräntan över 5 % och dollarn på 22-månadershögsta, medan arbetsmarknaden anställer allt mindre.",
-  "fed": "Fed höjde 9 december enhälligt med 0,25 enheter till 4,00–4,25 %. Protokollet som släpptes 30 december visade att nästan alla ledamöter ser fler höjningar som troligen lämpliga och att ett par diskuterade 50 punkter; medianprognosen ligger på 4,6 % i slutet av 2027. CME prisar 85 % chans för en höjning vid mötet 26–27 januari och Wells Fargo väntar höjningar i januari och mars.",
-  "inflation": "KPI steg 3,7 % på ett år i november (−0,1 % på månaden), i linje med förväntan, och kärn-KPI steg till 2,9 % från 2,6 %. Kärn-PCE, Feds favoritmått, kom in på 3,4 % mot väntade 3,3 % och PPI ligger på 5,7 %. Fed beskriver framstegen mot målet på 2 % som avstannade.",
-  "jobs": "Arbetslösheten sjönk till 4,0 % i november men antalet jobb minskade med 6 000. Nyanmälda arbetslösa ligger lågt på 181 000 i veckan till 19 december. Bilden är en arbetsmarknad som anställer allt mindre men utan stora uppsägningar.",
-  "rates": "10-årsräntan ligger på 5,07 % och 2-årsräntan på 4,85 %, så kurvan är svagt positiv (0,23 enheter), och dollarindex nådde 107, högsta sedan mars 2025; USD/SEK är 10,58. Långräntor över 5 % pressar värderingen av tillväxtaktier och gör billiga kvalitetsbolag med låg PEG relativt mer intressanta. Högriskspreaden är låg på 3,5 % och VIX 16,8, så marknaden prisar inte in någon större stress.",
-  "risks": "En ny inflationsöverraskning i KPI 13 januari kan prisa in fler höjningar och lyfta långräntorna ytterligare. Kinas svar på exportlagen och attacker kring Hormuz som lyfter oljan är de största geopolitiska riskerna. En svag jobbrapport 8 januari kan å andra sidan dämpa höjningsförväntningarna.",
-  "portfolio": "Swingarna är hävstångade, så sidans känslighetsmått förstärks: CoreWeave rör sig historiskt omkring 4,5 % per +0,25 enheter i 10-årsräntan och Constellation 2,1 %, vilket med hävstång 4,6 respektive 3,8 blir cirka 8–21 % i produkterna, medan Oracle har låg räntekänslighet (−0,3 %). Oljeshortarna förlorar när oljan stiger: BNO rör sig cirka 8,3 % per +10 % i oljan, grovt −42 % för VT1319 (hävstång 5) och −83 % för VT1312 (hävstång 10), så gårdagens oljefall gynnade dem. Allt är i dollar, så USD/SEK på 10,58 påverkar värdet i kronor direkt; en starkare dollar slår samtidigt mot Oracle (−4,2 % per +5 % i dollarindex) och Amazon (−3,2 %).",
-  "strategy": "Höga räntor och Fed-höjningar pressar multiplarna, vilket skapar fler stora bolag nära eller under 200W, särskilt inom mjukvara, media och halvledare. För en strategi med hävstång betyder det samtidigt att räntestötar slår hårdare, och flera av de hävstångade positionerna ligger redan bortom stoppnivåerna. Analysen pekar mot att kvalitet med låg PEG och stigande prognoser väger tyngst i detta läge.",
+  "headline": "Fed är i höjningsläge med kärn-PCE på 3,4 % och 10-årsräntan över 5 %, och nyårsaftonens oljerusning ökar inflationsrisken inför jobbrapporten 8 januari.",
+  "fed": "Fed höjde 9 december styrräntan med 0,25 enheter till 4,00–4,25 % med rösterna 12–0. Protokollet som släpptes 30 december visar att nästan alla ledamöter ser fler höjningar som lämpliga, att ett par är öppna för större steg än 0,25 enheter om inflationen inte sjunker, och att de flesta anser att inflationsnedgången har stannat av; 17 av 18 ser räntan över dagens nivå i slutet av 2027. Inför mötet 26–27 januari prisade terminerna omkring 83 % chans för en höjning enligt Admirals (22 december), och enligt Reuters räknar marknaden med en höjning i januari och en till i mars eller april.",
+  "inflation": "KPI steg 3,7 % på ett år i november och kärn-KPI 2,9 %, upp från 2,6 %, medan kärn-PCE steg till 3,4 % mot väntat 3,3 %. Producentpriserna ökade 5,7 % på ett år. Prediktionsmarknaden Kalshi väntar sig 3,3 % KPI och 2,9 % kärn-KPI för december, men oljans uppgång på nyårsafton talar för högre energipriser i januari.",
+  "jobs": "Arbetsmarknaden bromsar: november gav −6 000 jobb, september och oktober reviderades ned med sammanlagt 78 000 och arbetslösheten låg på 4,0 %. Nyanmälda arbetslösa var 188 000 senaste veckan, i linje med väntat 185 000. Reuters enkät väntar 67 000 nya jobb och 4,1 % arbetslöshet i decemberrapporten 8 januari.",
+  "rates": "10-årsräntan låg på 5,06 % den 30 december enligt sidans data och CEO Economy rapporterar 5,21 % efter nyårsaftonens handel, medan 2-årsräntan ligger kring 4,8–5,0 % och kurvan är svagt positiv. Dollarindex är 107,4 och en dollar kostar 10,66 kronor. Med realräntor på den nivån pressas multiplarna för tillväxtbolag, medan kreditspreaden för högriskobligationer på 3,6 % visar att kreditmarknaden ännu är lugn.",
+  "risks": "En amerikansk attack mot Iran eller fler störningar i Hormuz kan lyfta oljan och inflationen ytterligare och tvinga fram större höjningar. Kinas svar på chiplagen, bland annat kring sällsynta jordartsmetaller 10 januari, är en risk för halvledare. Åt andra hållet kan en svag jobbrapport dämpa höjningsförväntningarna.",
+  "portfolio": "Alla Dons swingar är i dollar, så dollarns uppgång till 10,66 kronor stöder värdet i kronor. Oljeshortarna är mest makrokänsliga: BNO rör sig omkring 8,3 % per 10 % högre olja (korrelation 0,95), vilket med hävstång 5 och 10 blir ungefär −42 % och −83 %, och nyårsaftonens +6,2 % kostade grovt 30 % respektive 60 %. Räntekänsligheten i CoreWeave (4,5 % per 0,25 enheter), Constellation (2,1 %) och SoFi (1,5 %) har låg förklaringsgrad, så bolagsnyheter väger tyngre än räntan, men hävstången på 3,8–5,3 gånger förstärker varje rörelse.",
+  "strategy": "Höga räntor och en Fed som höjer gör att multiplar snarare pressas än stiger, vilket ger fler stora bolag nära eller under 200W, särskilt inom mjukvara och halvledare. För en strategi med hävstång betyder det större svängningar och att stoppnivåerna nås snabbare, så vänteläget före jobbrapporten och KPI är en källa till volatilitet. Analysen är ingen rekommendation.",
   "calendar": [
    {
-    "date": "2026-12-31",
-    "name": "Nyanmälda arbetslösa (USA)",
-    "why": "Veckomått på arbetsmarknaden; förra 181 000.",
-    "key": "claims",
-    "exp": 185
-   },
-   {
-    "date": "2027-01-01",
-    "name": "Exportlagen för chip träder i kraft",
-    "why": "Kinas eventuella motåtgärder kan slå mot halvledare och chiputrustning.",
-    "key": "",
-    "exp": null
-   },
-   {
     "date": "2027-01-04",
-    "name": "ISM tillverkning (USA) och första handelsdag i Stockholm",
-    "why": "Industrins läge och prisindex; Stockholm reagerar då på Fed-protokollet.",
+    "name": "Första handelsdag 2027 (Stockholm och USA)",
+    "why": "OMXS30 har i snitt stigit 0,68 % första dagen senaste 20 åren; Stockholm reagerar då på Fed-protokollet och oljan.",
     "key": "",
     "exp": null
    },
    {
     "date": "2027-01-05",
-    "name": "JOLTS lediga jobb (USA, november)",
-    "why": "Visar efterfrågan på arbetskraft; Stockholmsbörsen har halvdag.",
+    "name": "ISM tillverkning och JOLTS (USA)",
+    "why": "Industrins läge och efterfrågan på arbetskraft; tidig prognos ISM 55,0 och JOLTS 7,75 miljoner.",
     "key": "",
     "exp": null
    },
    {
     "date": "2027-01-06",
-    "name": "ISM tjänster (USA)",
-    "why": "Tjänstesektorn driver inflationen; Stockholmsbörsen stängd (trettondagen).",
+    "name": "ADP-jobben (USA) och euroområdets inflation",
+    "why": "ADP väntas ge 40 000 jobb enligt tidig prognos; Stockholmsbörsen är stängd (trettondagen).",
     "key": "",
     "exp": null
    },
    {
     "date": "2027-01-07",
-    "name": "Nyanmälda arbetslösa (USA)",
-    "why": "Sista veckomåttet före jobbrapporten.",
+    "name": "ISM tjänster och nyanmälda arbetslösa (USA)",
+    "why": "Tjänstesektorn driver inflationen, tidig prognos 55,3; sista veckomåttet före jobbrapporten.",
     "key": "claims",
     "exp": null
    },
    {
     "date": "2027-01-08",
     "name": "Jobbrapporten (nya jobb, december)",
-    "why": "Efter −6 000 i november avgör den om Fed höjer i januari; konsensus 70 000 enligt Forex Fundamentals, Continuum räknar med 125 000.",
+    "why": "Efter −6 000 i november avgör den om Fed höjer i januari; Reuters enkät väntar 67 000.",
     "key": "pay",
-    "exp": 70
+    "exp": 67
    },
    {
     "date": "2027-01-08",
     "name": "Arbetslösheten (december)",
-    "why": "Låg 4,0 % i november; Continuum räknar med oförändrat.",
+    "why": "Låg på 4,0 % i november; Reuters enkät väntar 4,1 %.",
     "key": "unemp",
+    "exp": 4.1
+   },
+   {
+    "date": "2027-01-10",
+    "name": "Kinas uppskjutna regler för sällsynta jordartsmetaller löper ut",
+    "why": "Kan bli Kinas svar på chiplagen och slå mot halvledare och försvar.",
+    "key": "",
     "exp": null
    },
    {
     "date": "2027-01-13",
     "name": "KPI (december)",
-    "why": "Den viktigaste siffran före Fed-mötet; förra 3,7 %.",
+    "why": "Den viktigaste siffran före Fed-mötet; förra 3,7 %, Kalshi väntar 3,3 %.",
     "key": "cpi",
-    "exp": null
+    "exp": 3.3
    },
    {
     "date": "2027-01-13",
     "name": "Kärn-KPI (december)",
-    "why": "Steg till 2,9 % i november; en ny uppgång stärker höjningsfallet.",
+    "why": "Steg till 2,9 % i november; Kalshi väntar oförändrat 2,9 %.",
     "key": "core",
-    "exp": null
+    "exp": 2.9
    },
    {
     "date": "2027-01-27",
     "name": "Feds räntebesked",
-    "why": "Marknaden prisar 85 % chans för en höjning med 0,25 enheter.",
+    "why": "Marknaden prisar en höjning med 0,25 enheter till 4,25–4,50 %.",
     "key": "",
     "exp": null
    }
   ],
   "sources": [
    {
-    "t": "Federal Reserve: Minutes of the FOMC, December 8-9, 2026",
-    "u": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
-   },
-   {
-    "t": "Federal Reserve: FOMC statement 9 december 2026",
-    "u": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-   },
-   {
-    "t": "macro.markets: FOMC-protokollet december 2026",
-    "u": "https://macro.markets/blog/december-2026-fomc-minutes-january-vote"
-   },
-   {
-    "t": "Eurasia Business News: Wall Street faller efter Fed-protokollet",
-    "u": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
-   },
-   {
-    "t": "Financeintime: Wall Streets tredje raka nedgång",
-    "u": "https://financeintime.com/news/2026/12/30/wall-street-was-already-falling-for-a-third-day-when-the-fed-minutes-arrived"
-   },
-   {
-    "t": "Regards of Wallstreet: kalender inför Fed 27 januari",
-    "u": "https://www.regardsofwallstreet.com/news/december-jobs-report-2026-january-8-date-forecast"
-   },
-   {
-    "t": "Forex Fundamentals: NFP 8 januari 2027",
-    "u": "https://forexfundamentals.com/economic-calendar/nfp/2027-01-08"
-   },
-   {
-    "t": "Continuum Economics: Preview december-jobben",
-    "u": "https://continuumeconomics.com/a/5eaa7dac/preview-due-january-8-us-december-employment-non-farm-payrolls-a-rebound-after-a-weak-month"
-   },
-   {
-    "t": "Finanstid: Nyårsveckan, börsens öppettider",
-    "u": "https://finanstid.se/veckan-som-kommer-nyar-vecka-53-2026"
-   },
-   {
-    "t": "Sidans makrodata (macro.json, FRED)",
+    "t": "Sidans data (universe.json och macro.json, 1 jan)",
     "u": "https://handahama0-netizen.github.io/full-throttle/"
    },
    {
-    "t": "Qanvo: Stock market today, Dec 30",
-    "u": "https://qanvo.app/briefings/2026-12-30/after-close"
+    "t": "Stockanalysis: Fed-protokollet december 2026",
+    "u": "https://stockanalysis.com/news/fed-minutes-december-2026/"
+   },
+   {
+    "t": "Longbridge/MarketWatch: Fed-protokollet, inflationen har 'stannat av'",
+    "u": "https://longbridge.com/news/310104766"
+   },
+   {
+    "t": "Admirals: veckan 4–8 januari 2027",
+    "u": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+   },
+   {
+    "t": "Admirals: inför jobbrapporten 8 januari",
+    "u": "https://admiralmarkets.com/analytics/traders-blog/nonfarm-payrolls-preview-8-january-2027"
+   },
+   {
+    "t": "Reuters via Mix 92.9: jobbdatan kan skaka börsen i början av 2027",
+    "u": "https://mix929.com/2026/12/31/jobs-data-could-provide-early-2027-jolt-for-us-stocks/"
+   },
+   {
+    "t": "Kalshi: marknaden väntar 3,3 % KPI för december",
+    "u": "https://kalshi.com/economics/cpi-predictions"
+   },
+   {
+    "t": "CEO Economy: S&P 500 −0,90 % sista dagen 2026, +6,14 % för året",
+    "u": "https://ceoeconomy.com/article/nyse-market-close-2026-12-31"
+   },
+   {
+    "t": "The Edge: Brent +7,1 % till 90,3 dollar",
+    "u": "https://edgeconsultancykw.com/oil-update-31-december-2026/"
    }
   ]
  }
